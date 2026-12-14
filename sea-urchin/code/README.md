@@ -1,8 +1,8 @@
 # Sea urchin surface code
 
-The [HTML viewers](../viewers) are self-contained. The Python scripts are the original surface reconstruction, fluorescence projection, and viewer build code. The [provenance reports](../provenance) record the input stacks and parameters for each sample.
+The [HTML viewers](../viewers) are self-contained. The Python scripts are the original surface reconstruction, fluorescence projection, and viewer build code. The [ST11 provenance report](../provenance/ST11_488_Surface_MIP.json) records the input stack and parameters.
 
-- `build_urchin_488_surface.py 11 12 13 14` builds the final 488 viewers on the acquisition workstation. ST11 uses the detailed Screened Poisson mesh and the local ridge MIP. ST12–14 use fluorescence-derived surface shells.
+- `build_urchin_488_surface.py 11` builds the ST11 488 viewer on the acquisition workstation. It uses the detailed Screened Poisson mesh and the local ridge MIP.
 - `build_st11_surface_mip.py` and `adaptive_st11_membrane_mip.py` create and refine the ST11 projection. `build_st11_488_volume.py` builds the original volume preview. The corresponding HTML templates and JS runtimes are alongside these scripts.
 - `flatten_urchin_selected_soi.py`, `build_urchin_soi_voronoi.py`, and `build_urchin_selected_soi_viewer.py` produce the selected SOI chart and its Voronoi overlay. Recomputing the SOI chart requires the Python packages `libigl` and `shapely`.
 

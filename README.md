@@ -21,16 +21,11 @@ Run the restore script from the repository root to join the files and verify the
 python dicty/restore_archive.py dicty-downloads
 ```
 
-## Sea urchin surfaces
+## ST11 sea urchin surface
 
 Download the HTML files and open them locally in a WebGL-capable browser.
 
-| Stack | Viewer |
-| --- | --- |
-| ST11 | [Original 488 volume + Surface MIP](sea-urchin/viewers/ST11_488_Surface_MIP.html) |
-| ST12 | [488 Surface MIP](sea-urchin/viewers/ST12_488_Surface_MIP.html) |
-| ST13 | [488 Surface MIP](sea-urchin/viewers/ST13_488_Surface_MIP.html) |
-| ST14 | [488 Surface MIP](sea-urchin/viewers/ST14_488_Surface_MIP.html) |
+- [Original 488 volume + Surface MIP](sea-urchin/viewers/ST11_488_Surface_MIP.html)
 
 Click the ST11 Surface MIP to locate the center of its sampling window in the original stack. The 3D overview averages 4×4 blocks in XY and retains all 425 Z planes. The surface projection samples the native TIFF.
 

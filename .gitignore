@@ -5,6 +5,7 @@ __pycache__/
 *.tiff
 *.zip
 *.zip.[0-9][0-9][0-9]
+*.zip.part[0-9][0-9][0-9]
 *.tmp
 sea-urchin/source_materials/
 sea-urchin/code/tools/

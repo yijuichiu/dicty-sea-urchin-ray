@@ -9,10 +9,16 @@ Dataset 26110, acquisition frames 11–30, channels Ch2 and Ch3. The original pa
 - [Original package README](dicty/package/README.md)
 - [Archive size and SHA-256 checksums](dicty/release-archive.json)
 
-Download both archive parts from the [Dicty dataset release](https://github.com/yijuichiu/dicty-sea-urchin-ray/releases/tag/dicty-26110). To restore the original ZIP, run this command from the repository root with the folder containing both downloads.
+Download all archive parts from the [Dicty dataset release](https://github.com/yijuichiu/dicty-sea-urchin-ray/releases/tag/dicty-26110). The GitHub CLI can download the whole set at once.
 
 ```text
-python dicty/restore_archive.py PATH_TO_DOWNLOADS
+gh release download dicty-26110 --repo yijuichiu/dicty-sea-urchin-ray --pattern "*.zip.part*" --dir dicty-downloads
+```
+
+Run the restore script from the repository root to join the files and verify the original ZIP.
+
+```text
+python dicty/restore_archive.py dicty-downloads
 ```
 
 ## Sea urchin surfaces

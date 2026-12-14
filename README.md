@@ -9,7 +9,7 @@ Dataset 26110, acquisition frames 11–30, channels Ch2 and Ch3. The original pa
 - [Original package README](dicty/package/README.md)
 - [Archive size and SHA-256 checksums](dicty/release-archive.json)
 
-Download both archive parts from the [Dicty dataset release](https://github.com/ucsd-tan-lab/dicty-sea-urchin-ray/releases/tag/dicty-26110). To restore the original ZIP, run this command from the repository root with the folder containing both downloads.
+Download both archive parts from the [Dicty dataset release](https://github.com/yijuichiu/dicty-sea-urchin-ray/releases/tag/dicty-26110). To restore the original ZIP, run this command from the repository root with the folder containing both downloads.
 
 ```text
 python dicty/restore_archive.py PATH_TO_DOWNLOADS
@@ -32,3 +32,8 @@ Click the ST11 Surface MIP to locate the center of its sampling window in the or
 - [ST11 saved SOI selector](sea-urchin/viewers/Surface_SOI_Selector.html)
 - [ST11 flattened SOI and Voronoi](sea-urchin/viewers/SOI_001_Flattened.html)
 - [Meshes](sea-urchin/meshes), [provenance](sea-urchin/provenance), and [source and rebuild notes](sea-urchin/code/README.md)
+
+## Meeting files
+
+- [Raup shell coiling HTML](meeting/raup-shell-coiling.html)
+- [Sea urchin surface presentation](meeting/urchine_surface.pptx)

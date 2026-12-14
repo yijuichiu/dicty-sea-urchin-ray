@@ -1,0 +1,56 @@
+{
+  "native": true,
+  "bin_zyx": [
+    1,
+    1,
+    1
+  ],
+  "source_planes": 425,
+  "inputs": [
+    {
+      "path": "D:\\urchin_ray\\source_materials\\st11_original_tiff\\st-11_fixed-salty-PFA_full-stack_405.tif",
+      "fingerprint": "ef2503b992e1e7a5a0d671ac02b5581954bf6bcc54b0deba89fef5b263c7e88b"
+    },
+    {
+      "path": "D:\\urchin_ray\\source_materials\\st11_original_tiff\\st-11_fixed-salty-PFA_full-stack_488.tif",
+      "fingerprint": "3191665eb6aac1560aa41a7b78904931f20849bda5b42bb02d2694f36413e783"
+    }
+  ],
+  "voxel_zyx_um": [
+    1.0,
+    0.260000057,
+    0.260000057
+  ],
+  "faces": 36672,
+  "chart_faces": 11291,
+  "nuclei": 2616,
+  "atlas_shape": [
+    3360,
+    4096,
+    3
+  ],
+  "depths_um_405_488": [
+    [
+      -8.0,
+      3.0
+    ],
+    [
+      -4.0,
+      3.0
+    ]
+  ],
+  "step_um": 0.5,
+  "default_display_levels_405_488": [
+    [
+      8.013480091094971,
+      156.97536088562003
+    ],
+    [
+      20.32547664642334,
+      192.58369384765624
+    ]
+  ],
+  "valid_face_center_fraction": 0.9997873962572699,
+  "mesh_sha256": "c4fed7bbeb9f36dc1b3338c8091e33abfed3ed1b8a1b86116fa15f3a116a325d",
+  "html": "D:\\urchin_ray\\sea_urchin_nuclear_features\\results\\st11_405_full_3d\\surface_poisson_trial\\surface_fluorescence\\st11_surface_mip.html"
+}

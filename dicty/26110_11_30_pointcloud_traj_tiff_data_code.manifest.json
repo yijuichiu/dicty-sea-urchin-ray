@@ -1,0 +1,1986 @@
+{
+  "dataset": "26110",
+  "original_frames": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "created_UTC": "2026-11-18T02:08:42.477507+00:00",
+  "source_bytes": 4344826794,
+  "source_code_included": true,
+  "current_HTML_snapshots_rebuild_exactly": true,
+  "raw16_outline_TIFFs": 14,
+  "mask_ID_TIFFs": 14,
+  "files": [
+    {
+      "path": "OT_ROI_v1/mask_metadata.json",
+      "category": "ROI_and_reader",
+      "bytes": 1554,
+      "sha256": "218aa22d91ad237d87db021c623f41a1ec6e365a851506eb6a29c7f8680b8ad5",
+      "source": "D:\\CellSorting_Ray\\26110\\OT_ROI_v1\\mask_metadata.json"
+    },
+    {
+      "path": "OT_ROI_v1/mask_native_XY.npz",
+      "category": "ROI_and_reader",
+      "bytes": 13692,
+      "sha256": "cd4259783cc14eb1ec1f5522dbb2e6d4e74074c131a46282a1dd3824f5d6e6f8",
+      "source": "D:\\CellSorting_Ray\\26110\\OT_ROI_v1\\mask_native_XY.npz"
+    },
+    {
+      "path": "OT_ROI_v1/mask_native_XY.png",
+      "category": "ROI_and_reader",
+      "bytes": 4909,
+      "sha256": "07a3b67008e354c04f4d7a7d2b966250dd2390c5a9e857ec8c55532dc53616d7",
+      "source": "D:\\CellSorting_Ray\\26110\\OT_ROI_v1\\mask_native_XY.png"
+    },
+    {
+      "path": "OT_ROI_v1/native_masked_reader.py",
+      "category": "ROI_and_reader",
+      "bytes": 1073,
+      "sha256": "30c112140dbf2cb4fe61a894635c137fdebcde159658ba0c9705eb18e7d60ce3",
+      "source": "D:\\CellSorting_Ray\\26110\\OT_ROI_v1\\native_masked_reader.py"
+    },
+    {
+      "path": "OT_ROI_v1/user_polygon.json",
+      "category": "ROI_and_reader",
+      "bytes": 3983,
+      "sha256": "eee68136e3a3e21b715f509edccc628a148c9bea416b85594db86a1bcc9e4627",
+      "source": "D:\\CellSorting_Ray\\26110\\OT_ROI_v1\\user_polygon.json"
+    },
+    {
+      "path": "btrack_11_30/26110_btrack_11_30.html",
+      "category": "trajectory",
+      "bytes": 9755546,
+      "sha256": "0ec1485c3cbe218547bc00ed88d421d19b012cfaf992b6b91e042b15da3d8f85",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\26110_btrack_11_30.html"
+    },
+    {
+      "path": "btrack_11_30/26110_btrack_11_30.npz",
+      "category": "trajectory",
+      "bytes": 1341567,
+      "sha256": "339e485fe6e65258ffb4cc1b2d22f73e98aa84fafd7662141b6f545834ddba30",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\26110_btrack_11_30.npz"
+    },
+    {
+      "path": "btrack_11_30/26110_btrack_11_30_links_review.csv",
+      "category": "trajectory",
+      "bytes": 4589069,
+      "sha256": "5a12109115e139245f3c6ee8b607a229920af4d1df4760399acbd344d4040591",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\26110_btrack_11_30_links_review.csv"
+    },
+    {
+      "path": "btrack_11_30/26110_btrack_11_30_tracked_points.csv",
+      "category": "trajectory",
+      "bytes": 5887726,
+      "sha256": "96f1782c2a9b5ed8c5b6db2509568f7fd3614fac9b9fd6a895a40b689eb3bf63",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\26110_btrack_11_30_tracked_points.csv"
+    },
+    {
+      "path": "btrack_11_30/26110_btrack_11_30_tracks_summary.csv",
+      "category": "trajectory",
+      "bytes": 797108,
+      "sha256": "c496161577841916254247b5bd04b4d8562bdd48c7d96734e58971ce878fea28",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\26110_btrack_11_30_tracks_summary.csv"
+    },
+    {
+      "path": "btrack_11_30/Ch2/26110_Ch2_btrack.h5",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 616244,
+      "sha256": "5117a5c32c6533187c0a00efab726be6c96dd8c2b3dec06686ca8f618d91830c",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch2\\26110_Ch2_btrack.h5"
+    },
+    {
+      "path": "btrack_11_30/Ch2/26110_Ch2_gap_predictions.csv",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 15951,
+      "sha256": "fce02479122b4027bb71f25c6f16f43980ba75b0e153dba16220f6fa6bb54d59",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch2\\26110_Ch2_gap_predictions.csv"
+    },
+    {
+      "path": "btrack_11_30/Ch2/26110_Ch2_tracked_points.csv",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 1407859,
+      "sha256": "71a5eb3db4b2188eeba45ddcb9434a89bf1c98814d79f40cb76fc32057a6e1a6",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch2\\26110_Ch2_tracked_points.csv"
+    },
+    {
+      "path": "btrack_11_30/Ch2/26110_Ch2_tracks_summary.csv",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 214772,
+      "sha256": "034b7d04f2dac0550fd73743b57d01020872046f47df6f51fa7d76abb58e8066",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch2\\26110_Ch2_tracks_summary.csv"
+    },
+    {
+      "path": "btrack_11_30/Ch2/config_Ch2.json",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 2896,
+      "sha256": "47c5767f3321fc45ef51d9dfc306e43b2e8c0140f6fd121a562f7f99564f6175",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch2\\config_Ch2.json"
+    },
+    {
+      "path": "btrack_11_30/Ch2/motion_only_metrics.json",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 288,
+      "sha256": "2b1e5f5e8224b5ad26292078471503796043ce622564bfb4a7ab3f6c3dce4a19",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch2\\motion_only_metrics.json"
+    },
+    {
+      "path": "btrack_11_30/Ch2/motion_only_tracklets.json",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 720985,
+      "sha256": "5ff209852bbcb1d97ae2e27fbe13c43f92a2d0a179e047432097d3b3a27a76e7",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch2\\motion_only_tracklets.json"
+    },
+    {
+      "path": "btrack_11_30/Ch2/tracking_QA.json",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 1754,
+      "sha256": "805f2af483e392c55a299da4d1c2b4531ca0129d688cdaad9666cf303ba71826",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch2\\tracking_QA.json"
+    },
+    {
+      "path": "btrack_11_30/Ch2/trajectories.json",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 1546499,
+      "sha256": "62da671bf1b4406dd36a329ad07957288b4d9f0d9214b344007637cb836e09b3",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch2\\trajectories.json"
+    },
+    {
+      "path": "btrack_11_30/Ch3/26110_Ch3_btrack.h5",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 1871532,
+      "sha256": "ef5adeeeec075eb8cc2c258976f766065cc84eb7669c817ea23030fff62688a4",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch3\\26110_Ch3_btrack.h5"
+    },
+    {
+      "path": "btrack_11_30/Ch3/26110_Ch3_gap_predictions.csv",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 52108,
+      "sha256": "f94011c521ea916c8f2382a4cdd96404f3adf33747933ca131c33321a9ae3297",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch3\\26110_Ch3_gap_predictions.csv"
+    },
+    {
+      "path": "btrack_11_30/Ch3/26110_Ch3_tracked_points.csv",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 4484078,
+      "sha256": "e861ce8c8750b385dd49783a4dec67ab4e1af0023ba47bd7431cd4e26eb528d6",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch3\\26110_Ch3_tracked_points.csv"
+    },
+    {
+      "path": "btrack_11_30/Ch3/26110_Ch3_tracks_summary.csv",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 584867,
+      "sha256": "fb830ec14a86c0dbbba7a736834178696be78826c044adf0801e101da3ab5fdb",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch3\\26110_Ch3_tracks_summary.csv"
+    },
+    {
+      "path": "btrack_11_30/Ch3/Ch3_unassigned_by_linker.csv",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 666,
+      "sha256": "0c41608877a4f78f74d994277fdc13389345b244ceca30a6622ed3bc3357ac82",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch3\\Ch3_unassigned_by_linker.csv"
+    },
+    {
+      "path": "btrack_11_30/Ch3/config_Ch3.json",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 2896,
+      "sha256": "2fc8ddc364186c45c7785c6403fb7b5e9c5c17c87bc513fbabcffee38e3c4557",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch3\\config_Ch3.json"
+    },
+    {
+      "path": "btrack_11_30/Ch3/motion_only_metrics.json",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 320,
+      "sha256": "404eeeb70d054fd40066b0009262f4549892552302d24f6d7c9cb13e7d6bf1d6",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch3\\motion_only_metrics.json"
+    },
+    {
+      "path": "btrack_11_30/Ch3/motion_only_tracklets.json",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 2244751,
+      "sha256": "ca1fe0c8ca7b0e85a8cc5890d523fe9b7b92351df8e22607e9f3cb67ee405be1",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch3\\motion_only_tracklets.json"
+    },
+    {
+      "path": "btrack_11_30/Ch3/tracking_QA.json",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 1862,
+      "sha256": "a4d7093c344c0f5801dc2b6ca64c5526d22e9c76c8700138a6d8f20a8d26f30d",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch3\\tracking_QA.json"
+    },
+    {
+      "path": "btrack_11_30/Ch3/trajectories.json",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 4655498,
+      "sha256": "a751771b9106a05dbe439e6bc8784e578997e37dbb9eca524cde7553afe5d651",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\Ch3\\trajectories.json"
+    },
+    {
+      "path": "btrack_11_30/DELIVERY_QA.json",
+      "category": "trajectory",
+      "bytes": 6823,
+      "sha256": "7c99c8b810b41a9b101f1a26ae0bc166354a5b411d9c94993b9bf8d02cde2428",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\DELIVERY_QA.json"
+    },
+    {
+      "path": "btrack_11_30/README.md",
+      "category": "trajectory",
+      "bytes": 3775,
+      "sha256": "a5f86cdc73a12c2512322fa9286098563ef18bc39953d818e9d2f1e31ae3dcad",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\README.md"
+    },
+    {
+      "path": "btrack_11_30/TRACKING_QA.json",
+      "category": "trajectory",
+      "bytes": 5440,
+      "sha256": "af09613d1a74f39b96a890b19ee9f6b26f31bf01861cbeca9f2b6dc42e8d7c15",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\TRACKING_QA.json"
+    },
+    {
+      "path": "btrack_11_30/_work/Ch3_exact_diagnostic.json",
+      "category": "tracking_diagnostic",
+      "bytes": 287,
+      "sha256": "769c887761e5b87d1588d6b4b1035962683376a98c9a8ba07fa37017bf4e0ebf",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\_work\\Ch3_exact_diagnostic.json"
+    },
+    {
+      "path": "btrack_11_30/build_viewer.py",
+      "category": "trajectory",
+      "bytes": 4859,
+      "sha256": "b3af5ee18ef16059bed4248e2fa94fde749f141932c62c69dcfb07d3d925b5df",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\build_viewer.py"
+    },
+    {
+      "path": "btrack_11_30/calibration_Ch2.json",
+      "category": "trajectory",
+      "bytes": 753,
+      "sha256": "0bf8d2a3f685b653dcb7c866a27f415485e5a610559840df7ef6f28c0a03b8f8",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\calibration_Ch2.json"
+    },
+    {
+      "path": "btrack_11_30/calibration_Ch3.json",
+      "category": "trajectory",
+      "bytes": 754,
+      "sha256": "ec73beed3d60908952da4eb47a380f8149beccfcf813a87ab9e012c609f8d1db",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\calibration_Ch3.json"
+    },
+    {
+      "path": "btrack_11_30/pilot/config_Ch2.json",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 2896,
+      "sha256": "47c5767f3321fc45ef51d9dfc306e43b2e8c0140f6fd121a562f7f99564f6175",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\pilot\\config_Ch2.json"
+    },
+    {
+      "path": "btrack_11_30/pilot/config_Ch3.json",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 2896,
+      "sha256": "2fc8ddc364186c45c7785c6403fb7b5e9c5c17c87bc513fbabcffee38e3c4557",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\pilot\\config_Ch3.json"
+    },
+    {
+      "path": "btrack_11_30/pilot/pilot_Ch2.json",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 1282,
+      "sha256": "f9c3f2ef1e7e3fc19810aa6742983b69636eaca9d1b1cd0383a3748831a5c140",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\pilot\\pilot_Ch2.json"
+    },
+    {
+      "path": "btrack_11_30/pilot/pilot_Ch3.json",
+      "category": "trajectory_channel_data_and_config",
+      "bytes": 1285,
+      "sha256": "9bc885f2b530371f2086b48263b04ef00ad160de47c9c87570949e2080575c8a",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\pilot\\pilot_Ch3.json"
+    },
+    {
+      "path": "btrack_11_30/run_tracking.py",
+      "category": "trajectory",
+      "bytes": 18380,
+      "sha256": "4ddefe04de70913e192d19fea511d4d43217dd5437b5a8414363e69a1b9b2c9d",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\run_tracking.py"
+    },
+    {
+      "path": "btrack_11_30/runtime_versions.json",
+      "category": "trajectory",
+      "bytes": 790,
+      "sha256": "62746d601c4d821d6ad3e29bec1439ea04b6374956aea2aafc9f9408b30d7d20",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\runtime_versions.json"
+    },
+    {
+      "path": "btrack_11_30/tracking_data.json",
+      "category": "trajectory",
+      "bytes": 15059196,
+      "sha256": "b568531fe5e8dbaec2a2a0f514c80eb739efe11cef6387f80c60b19e16494ced",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\tracking_data.json"
+    },
+    {
+      "path": "btrack_11_30/tracking_frame11_preview.png",
+      "category": "trajectory",
+      "bytes": 121545,
+      "sha256": "03fa2c290b73eac2de8bd83903af7cf676e77ad5d02a9f573db41e791ab2455e",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\tracking_frame11_preview.png"
+    },
+    {
+      "path": "btrack_11_30/tracking_frame30_preview.png",
+      "category": "trajectory",
+      "bytes": 122179,
+      "sha256": "31f8eb0ca2e91f2840029f427538a494076863a2ef4d53b6ba103016b98ef3fe",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\tracking_frame30_preview.png"
+    },
+    {
+      "path": "btrack_11_30/verify_tracking.py",
+      "category": "trajectory",
+      "bytes": 11232,
+      "sha256": "74848b207f086a7e8a35e7e69ccb1e7e68e3693f1b28d99c5998ae9aaea56cfc",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\verify_tracking.py"
+    },
+    {
+      "path": "btrack_11_30/viewer.template.html",
+      "category": "trajectory",
+      "bytes": 9728,
+      "sha256": "88320ab9b0bf68c375f4f5d120e670292e223e56b80d0bf9c03bc14688783e65",
+      "source": "D:\\CellSorting_Ray\\26110\\btrack_11_30\\viewer.template.html"
+    },
+    {
+      "path": "ch3_native_segmentation_tp10_12/_work/segment26110.py",
+      "category": "frozen_segmentation_dependency",
+      "bytes": 11127,
+      "sha256": "bb005bd745cccbe45b7a26093267250b07011ebaa686a4b458f323d94429476a",
+      "source": "D:\\CellSorting_Ray\\26110\\ch3_native_segmentation_tp10_12\\_work\\segment26110.py"
+    },
+    {
+      "path": "code/package_bundle.py",
+      "category": "packaging_source",
+      "bytes": 17099,
+      "sha256": "cfa62e1cd5b97cb6ffc8f66525d61b777bcad580d093702a9468b0ed19fbaf9f",
+      "source": "D:\\CellSorting_Ray\\26110\\deliverables\\_work\\package_bundle.py"
+    },
+    {
+      "path": "pointcloud_11_30/26110_pointcloud_11_30.csv",
+      "category": "pointcloud",
+      "bytes": 4613417,
+      "sha256": "efdca167f0bfc68bda02cef43d2a4590b37f079a9a18e15c84aab41c85245ed7",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\26110_pointcloud_11_30.csv"
+    },
+    {
+      "path": "pointcloud_11_30/26110_pointcloud_11_30.html",
+      "category": "pointcloud",
+      "bytes": 5472986,
+      "sha256": "e7e2bfa0b04596c23159cc642ef55dcc95062872932a695febc11614c96dc0bf",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\26110_pointcloud_11_30.html"
+    },
+    {
+      "path": "pointcloud_11_30/26110_pointcloud_11_30.npz",
+      "category": "pointcloud",
+      "bytes": 1078437,
+      "sha256": "c3771d778b7b400d1d4ee202bcddd0b7978a0fafc868fec864ffeeb103635834",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\26110_pointcloud_11_30.npz"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp11_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 61334,
+      "sha256": "e937ff9292e72bb3517577d5e756cabd26cf7b7f87be43a66cd61679c8b137ac",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp11_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp12_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 59392,
+      "sha256": "c2f027678f0e84bb95e1d7d056f0016aaafb60865e4b933812aee37c2c6362da",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp12_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp13_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 58780,
+      "sha256": "368826f49193f8d1c648f4f68a8d0d680e241df376363e2051ee7a14e6a69058",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp13_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp14_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 57160,
+      "sha256": "3dd1e6cf261cec8a2a62de4e63aa25f8cea7b823146623786ec594b211262a57",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp14_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp15_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 55468,
+      "sha256": "406222819514aee8e82d3fb8b2951a9b5ad756660807e90417f9d7d5ebecdd19",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp15_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp16_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 52786,
+      "sha256": "be565e5dd67f4eda36bba8226a8f7b33d898b645083cf6c28581be76e0daba20",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp16_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp17_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 50770,
+      "sha256": "5c5c1b31fe04427b1940a0bd0495053baa4ec20e997022d4bd09a97d46824a93",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp17_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp18_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 48862,
+      "sha256": "146f191111c2e4ad38964cf2a3dfd71666f8d81a225c2c2b851886625694ba6e",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp18_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp19_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 47783,
+      "sha256": "7145a06585986af23d82d62374d73b2d7a226ca9619a0073974f4b52db72aac8",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp19_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp20_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 44111,
+      "sha256": "10ba530e458aa3f6addf78ad69b4c391e0e13c5088ceeba99165bfc526923e23",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp20_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp21_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 44075,
+      "sha256": "f02f09db41eb85c4de306ba04142fada7723d5e685959c1a414bbb6cdbf57c92",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp21_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp22_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 41555,
+      "sha256": "ee13945d538a5942ec2f509f26a89366b9b87bba5fba9732ea987752359819c7",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp22_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp23_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 39377,
+      "sha256": "8fdd9fbce69419ec1e1110f8d097cc9f1f7a8f73ed0a9b8714614ab09c18eaa3",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp23_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp24_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 38765,
+      "sha256": "8b195042f7dbd03e3269ee05941d3db8f7dd2cd3e6ffedefaba1b209023d2cc9",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp24_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp25_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 37415,
+      "sha256": "ca0ee87cec68a55adf470257f934156b5ea2985cad967046f87fa8b44918224c",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp25_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp26_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 36551,
+      "sha256": "022637996fc5f4165ba4dbc36862433eb19541b055679fbe370d7caa06ddd5b9",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp26_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp27_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 34265,
+      "sha256": "66e6dca567f57a14977a34c237362755727fa81fd59c4f39271cd4c3dca70de7",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp27_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp28_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 33815,
+      "sha256": "21e143c9d7baa578c3b3fc4ac66d9c4e009fcc47af41af2bcd941b9426f25772",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp28_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp29_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 32591,
+      "sha256": "f3c5d0ae04a6d08408b5eb87d8f2d5e39f51dcb500c2ab7538e47778312d1f6f",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp29_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/PLY/26110_tp30_Ch2_green_Ch3_red.ply",
+      "category": "pointcloud_PLY",
+      "bytes": 32483,
+      "sha256": "043a0ac2aa303b03a891500233db3a0a8f079fb78101388c7417eeddcb655a83",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\PLY\\26110_tp30_Ch2_green_Ch3_red.ply"
+    },
+    {
+      "path": "pointcloud_11_30/POINTCLOUD_QA.json",
+      "category": "pointcloud",
+      "bytes": 14254,
+      "sha256": "e03eda83e0a4758949210e4df1b9e191c2e15d1890f70631bc56e8fb0c7b7756",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\POINTCLOUD_QA.json"
+    },
+    {
+      "path": "pointcloud_11_30/README.md",
+      "category": "pointcloud",
+      "bytes": 1141,
+      "sha256": "8e47c91d374ec18f3ea4794e45ea06e398c2f425cdafe361233a7019480e3d55",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\README.md"
+    },
+    {
+      "path": "pointcloud_11_30/VIEWER_QA.json",
+      "category": "pointcloud",
+      "bytes": 4827,
+      "sha256": "d3fc765b71b60c82e8661aa4483bc570a650b88a99a408142f98fa1e3b7f813f",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\VIEWER_QA.json"
+    },
+    {
+      "path": "pointcloud_11_30/build_pointcloud.py",
+      "category": "pointcloud",
+      "bytes": 6489,
+      "sha256": "0026cd125affd650f106cdda37209daefb298e7608e1e3e747a3ded8c8cd5277",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\build_pointcloud.py"
+    },
+    {
+      "path": "pointcloud_11_30/point_counts.csv",
+      "category": "pointcloud",
+      "bytes": 659,
+      "sha256": "c9fca3e17d04a00d1acf67e162433ab8b8292455abf42f3bedbd5104ff48bb94",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\point_counts.csv"
+    },
+    {
+      "path": "pointcloud_11_30/pointcloud_data.json",
+      "category": "pointcloud",
+      "bytes": 1835807,
+      "sha256": "8027962003476f5dffa1cfcda00e19efbf71aa50901ee12e7fede582022b9187",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\pointcloud_data.json"
+    },
+    {
+      "path": "pointcloud_11_30/pointcloud_frame11_preview.png",
+      "category": "pointcloud",
+      "bytes": 146042,
+      "sha256": "de9266b4667dcf29a4b24f310402f20b0d5698fc79f5db1d8cc4ba7e3eefd380",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\pointcloud_frame11_preview.png"
+    },
+    {
+      "path": "pointcloud_11_30/pointcloud_frame30_preview.png",
+      "category": "pointcloud",
+      "bytes": 116207,
+      "sha256": "5ec11d880afcd7f17cbdcaebb397c5907177b937f94b9b7640a4cd8a7f2c4bf8",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\pointcloud_frame30_preview.png"
+    },
+    {
+      "path": "pointcloud_11_30/refresh_viewer.py",
+      "category": "pointcloud",
+      "bytes": 668,
+      "sha256": "fa9f8031d48b0155e6e315424a8de7e41439935327c95b69277bb4d209beec38",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\refresh_viewer.py"
+    },
+    {
+      "path": "pointcloud_11_30/verify_viewer.py",
+      "category": "pointcloud",
+      "bytes": 8289,
+      "sha256": "77c42bc4471b61c39e0ee7b2335413501462e39229fdd077fa9a33617f75c3ac",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\verify_viewer.py"
+    },
+    {
+      "path": "pointcloud_11_30/viewer.template.html",
+      "category": "pointcloud",
+      "bytes": 4881,
+      "sha256": "cfdc09880e7ee5c3a36eb610c1d5f9fcf47a071f6ae6bbc7d891223e2573fb4a",
+      "source": "D:\\CellSorting_Ray\\26110\\pointcloud_11_30\\viewer.template.html"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp11_13_nativeROI_cells.csv",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 166788,
+      "sha256": "a59746473ea8620ba64c3e9b7008657f962f2a0a4754562b4a3d4f3d7c0df656",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp11_13_nativeROI_cells.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp11_13_nativeROI_checks.json",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 1153,
+      "sha256": "f21e7fd3e7ebee63f3e8acaab2c7885249dbb2995b15c43993962c0b3e760daf",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp11_13_nativeROI_checks.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp11_13_nativeROI_preview_Z136.png",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 481953,
+      "sha256": "345b10e5981ea7b108289cc93c251cbdf183a8cec942a68e028f3c780fdec271",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp11_13_nativeROI_preview_Z136.png"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp11_13_nativeROI_preview_Z136.png.verified.txt",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 90,
+      "sha256": "29916a015f2ffbf8874d909b588f8b012ba1d936942a43d3dab8d308c7be6532",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp11_13_nativeROI_preview_Z136.png.verified.txt"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp11_13_nativeROI_raw16_maskROI.tif",
+      "category": "raw16_with_outlines",
+      "bytes": 292734769,
+      "sha256": "48d8532331982624bb02056f3a92188ac4a98b72000b2aaced7d041f63408940",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp11_13_nativeROI_raw16_maskROI.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp14_16_nativeROI_cells.csv",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 150956,
+      "sha256": "8dd6fae2968c9be3f6d0cb7a35c24648d782be91189d76dd8497fb7872ef84e4",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp14_16_nativeROI_cells.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp14_16_nativeROI_checks.json",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 1153,
+      "sha256": "08c88cba1aa28975d81a3b37fdab6834d8f218b853287db733d1e94a895e5727",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp14_16_nativeROI_checks.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp14_16_nativeROI_preview_Z136.png",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 514261,
+      "sha256": "68d55cbf89f61c82f6c96afbf7fba325d07d26a43c0c71aa2ced4a71b87ed0b3",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp14_16_nativeROI_preview_Z136.png"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp14_16_nativeROI_preview_Z136.png.verified.txt",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 90,
+      "sha256": "c9ead0146cd0e35b1cb514894b8abfb996ca43725abbadb938271881bdb793d9",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp14_16_nativeROI_preview_Z136.png.verified.txt"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp14_16_nativeROI_raw16_maskROI.tif",
+      "category": "raw16_with_outlines",
+      "bytes": 302080257,
+      "sha256": "82e8c02962d233330936ee89cdf651426aeed11dd19dba68418225b056273714",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp14_16_nativeROI_raw16_maskROI.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp17_19_nativeROI_cells.csv",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 132933,
+      "sha256": "3a14b7b3a909ff400d9f5f7d32f0c8cadc888e865aac12e3d0047d2d304b5c17",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp17_19_nativeROI_cells.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp17_19_nativeROI_checks.json",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 1153,
+      "sha256": "8b3e3c7449c1dd3ea2347279516053d84823a0fb3e48c707743d2952420093c3",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp17_19_nativeROI_checks.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp17_19_nativeROI_preview_Z136.png",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 510324,
+      "sha256": "6e08b48936f38be70a8bdac8ee3ed92ba12dfb508567cdec8a31a4216c255d70",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp17_19_nativeROI_preview_Z136.png"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp17_19_nativeROI_preview_Z136.png.verified.txt",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 90,
+      "sha256": "44e5d8fb6e8a4ef5798ed495e7bf08517a0348be87bd81b1bf72f21cc7cceeb6",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp17_19_nativeROI_preview_Z136.png.verified.txt"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp17_19_nativeROI_raw16_maskROI.tif",
+      "category": "raw16_with_outlines",
+      "bytes": 300984881,
+      "sha256": "66fb710b972791910b3afd6eac810782bf0f172f4a8bdee492f2ed4e805b633a",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp17_19_nativeROI_raw16_maskROI.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp20_22_nativeROI_cells.csv",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 116568,
+      "sha256": "92f1fda438c137c8c439e347d6b4803d31f795adccb98fc4acdbb8bd77f30442",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp20_22_nativeROI_cells.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp20_22_nativeROI_checks.json",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 1153,
+      "sha256": "575d9ecff0633125e77d3e3c161cd08faa633126f5be49e518be75baea9476a1",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp20_22_nativeROI_checks.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp20_22_nativeROI_preview_Z136.png",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 485447,
+      "sha256": "d0e3d201bd6e6f85b835d9c9b4dfb85a7f782739352b7471b48150efe5fc3dde",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp20_22_nativeROI_preview_Z136.png"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp20_22_nativeROI_preview_Z136.png.verified.txt",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 90,
+      "sha256": "894fe99d73daad6a268f222caec951cb6b4faf1e154e205cfc3925444e45f6fc",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp20_22_nativeROI_preview_Z136.png.verified.txt"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp20_22_nativeROI_raw16_maskROI.tif",
+      "category": "raw16_with_outlines",
+      "bytes": 291524177,
+      "sha256": "f5d393cf500f170936a8b58a00fb16e72815d603f5555bcb0ddc5e648a6a54aa",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp20_22_nativeROI_raw16_maskROI.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp23_25_nativeROI_cells.csv",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 102790,
+      "sha256": "0dc8357ff56c4501e5cf1f994ea859af4c0a6424c9c9253f0b8da0e2a5284f87",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp23_25_nativeROI_cells.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp23_25_nativeROI_checks.json",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 1153,
+      "sha256": "9c1cd708a4afcdbad50fc4967327440ae4a49c8546ecbfb85d31c7fc20a46139",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp23_25_nativeROI_checks.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp23_25_nativeROI_preview_Z136.png",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 487716,
+      "sha256": "836886f21e6cdc7e5e82adf0a6f4f218da01b03869bd0f63d683ceb33d0426fb",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp23_25_nativeROI_preview_Z136.png"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp23_25_nativeROI_preview_Z136.png.verified.txt",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 90,
+      "sha256": "1eab3b37beb28298fa969c936871f6da4831015019aca8df56ce8568701f80e3",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp23_25_nativeROI_preview_Z136.png.verified.txt"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp23_25_nativeROI_raw16_maskROI.tif",
+      "category": "raw16_with_outlines",
+      "bytes": 293514337,
+      "sha256": "30a6884d7fe2e62d231029222c47309635b1ef72337c1ef61addf291404fd1f7",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp23_25_nativeROI_raw16_maskROI.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp26_28_nativeROI_cells.csv",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 94293,
+      "sha256": "285dfc50fb4803bb39ca4b2c4bbeaee54bd07b1df2fbb30502052af9f3039928",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp26_28_nativeROI_cells.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp26_28_nativeROI_checks.json",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 1153,
+      "sha256": "2e09af3896d3cb52eda66f4e1376d5f8d2750bc8b211e931ac221f58290dbf0f",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp26_28_nativeROI_checks.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp26_28_nativeROI_preview_Z136.png",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 501911,
+      "sha256": "06f2506489357f8430a3d57e67aed9cbd5b3685fde147d04e354ffec0e75cba8",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp26_28_nativeROI_preview_Z136.png"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp26_28_nativeROI_preview_Z136.png.verified.txt",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 90,
+      "sha256": "421f6e09a0c2e6dcd7635326571cec86cf22bde807d8a47ececb2fe2bba752c8",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp26_28_nativeROI_preview_Z136.png.verified.txt"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp26_28_nativeROI_raw16_maskROI.tif",
+      "category": "raw16_with_outlines",
+      "bytes": 292128566,
+      "sha256": "d0c63a90cdf2fc26a1354e8bad58760616dab573f27652603bb9d2d4f885ec9a",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp26_28_nativeROI_raw16_maskROI.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp29_30_nativeROI_cells.csv",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 59502,
+      "sha256": "3283dfc701b433622b8a651e902bee91851406e63830d3b1a8a733ee9b38c026",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp29_30_nativeROI_cells.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp29_30_nativeROI_checks.json",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 1099,
+      "sha256": "d441845bc91144edd612d13c324d02b8fd8bb95d677b8cd2e076ba68d08e4cf0",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp29_30_nativeROI_checks.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp29_30_nativeROI_preview_Z136.png",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 487562,
+      "sha256": "92f891cd29832ee72861f841190e091a4e02e890aed94d7f9e5bda87acc043b7",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp29_30_nativeROI_preview_Z136.png"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp29_30_nativeROI_preview_Z136.png.verified.txt",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 90,
+      "sha256": "032537e4d7037223b840a4eb8ed422ceb3268587dc1e41ed8b9f89d3aff80322",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp29_30_nativeROI_preview_Z136.png.verified.txt"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/26110_Ch2_tp29_30_nativeROI_raw16_maskROI.tif",
+      "category": "raw16_with_outlines",
+      "bytes": 198504932,
+      "sha256": "19283e7dfdde800d70e1642ded49d049f2bc62f34f49a411258365e3553f74e6",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\26110_Ch2_tp29_30_nativeROI_raw16_maskROI.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/labels/26110_Ch2_tp11_13_nativeROI_labels.tif",
+      "category": "mask_ID_TIFF",
+      "bytes": 2805201,
+      "sha256": "a0ab0909fd5d7dc3971ce7a54ddb3762a1a44602ce40303efffc9155aafb92ff",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\labels\\26110_Ch2_tp11_13_nativeROI_labels.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/labels/26110_Ch2_tp14_16_nativeROI_labels.tif",
+      "category": "mask_ID_TIFF",
+      "bytes": 2667313,
+      "sha256": "db07cea4cd0bdb6059dab5791ffdb1f0abc56a814292287caefb64d167eb2b07",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\labels\\26110_Ch2_tp14_16_nativeROI_labels.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/labels/26110_Ch2_tp17_19_nativeROI_labels.tif",
+      "category": "mask_ID_TIFF",
+      "bytes": 2528817,
+      "sha256": "d582a4f787c66b1769a0279629eead81b6d062bb2abd9fb810204310555aab20",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\labels\\26110_Ch2_tp17_19_nativeROI_labels.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/labels/26110_Ch2_tp20_22_nativeROI_labels.tif",
+      "category": "mask_ID_TIFF",
+      "bytes": 2398801,
+      "sha256": "50931b3c0a0b2a378fec1bdc847427b084303625430f889a47ded1546ebd1902",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\labels\\26110_Ch2_tp20_22_nativeROI_labels.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/labels/26110_Ch2_tp23_25_nativeROI_labels.tif",
+      "category": "mask_ID_TIFF",
+      "bytes": 2282289,
+      "sha256": "021f3facf568770cf83d2ef5d77bc27e91aec944496c3681b8622344964d57d4",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\labels\\26110_Ch2_tp23_25_nativeROI_labels.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/labels/26110_Ch2_tp26_28_nativeROI_labels.tif",
+      "category": "mask_ID_TIFF",
+      "bytes": 2203185,
+      "sha256": "33b36db369bed3155e39f00d762b04c2f836a980d219af7f0a69d30dc903c1c1",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\labels\\26110_Ch2_tp26_28_nativeROI_labels.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch2/labels/26110_Ch2_tp29_30_nativeROI_labels.tif",
+      "category": "mask_ID_TIFF",
+      "bytes": 1427985,
+      "sha256": "311b4740ac3448fd11ecb75f0fe138027157ba6fe16a84f75abf2a3a3f72c7ac",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch2\\labels\\26110_Ch2_tp29_30_nativeROI_labels.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp11_13_nativeROI_cells.csv",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 514687,
+      "sha256": "908bd8b69b6655446ea620110ded74d13eb831f1d6fe86cee372e8c86472db52",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp11_13_nativeROI_cells.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp11_13_nativeROI_checks.json",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 1156,
+      "sha256": "b8c72264e70ac673fe543587388bb37c2b8e36648fec264a31797988a2b99101",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp11_13_nativeROI_checks.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp11_13_nativeROI_preview_Z136.png",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 468886,
+      "sha256": "664e980498cb85c134916eb392fced294debcd720998822eae9d12776b9355e8",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp11_13_nativeROI_preview_Z136.png"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp11_13_nativeROI_preview_Z136.png.verified.txt",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 90,
+      "sha256": "1de24d860a92859621e8117388d612bc5f3f2b821898302924948eaa045ae613",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp11_13_nativeROI_preview_Z136.png.verified.txt"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp11_13_nativeROI_raw16_maskROI.tif",
+      "category": "raw16_with_outlines",
+      "bytes": 297320129,
+      "sha256": "bee6ecfcda47285e8bfabf2ba45d638d70f7a351e77c41020892285b4af0bfcc",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp11_13_nativeROI_raw16_maskROI.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp14_16_nativeROI_cells.csv",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 476097,
+      "sha256": "76aa9b7aa30a621c25aae8a8dcb35d4a8a19e95f97c462b5255951ef3afc17c1",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp14_16_nativeROI_cells.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp14_16_nativeROI_checks.json",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 1156,
+      "sha256": "0bd1d1615e05baa2255dbe3bc02de17b5df6b4472897449b46ce9cf4f44e3b3c",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp14_16_nativeROI_checks.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp14_16_nativeROI_preview_Z136.png",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 494095,
+      "sha256": "47efc5dc235294bf8a6cc8352ec0148c277c3ca8eb43cd98240b348efb834f9b",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp14_16_nativeROI_preview_Z136.png"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp14_16_nativeROI_preview_Z136.png.verified.txt",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 90,
+      "sha256": "5eb2234e7eccd11c172603ddd3e6e98284a610c182c0ceba477575e5adf836a0",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp14_16_nativeROI_preview_Z136.png.verified.txt"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp14_16_nativeROI_raw16_maskROI.tif",
+      "category": "raw16_with_outlines",
+      "bytes": 304408353,
+      "sha256": "56a248c2a99e45c2a01ea43ee3b2a1c103cace657216a15b12d4c3c0056ecfad",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp14_16_nativeROI_raw16_maskROI.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp17_19_nativeROI_cells.csv",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 425530,
+      "sha256": "ab955d5311274dab3869928fdb650a4395725a48b803cf00f7019ecb865265a2",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp17_19_nativeROI_cells.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp17_19_nativeROI_checks.json",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 1156,
+      "sha256": "9fbafc10627db0eeeaddd2646c3848258d57948f563cf75b1043b426520ba168",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp17_19_nativeROI_checks.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp17_19_nativeROI_preview_Z136.png",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 487433,
+      "sha256": "2e7ec89e30eea20f3483f43f79b4904463045761e0a12bac6140793052b4d8f6",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp17_19_nativeROI_preview_Z136.png"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp17_19_nativeROI_preview_Z136.png.verified.txt",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 90,
+      "sha256": "1de24d860a92859621e8117388d612bc5f3f2b821898302924948eaa045ae613",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp17_19_nativeROI_preview_Z136.png.verified.txt"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp17_19_nativeROI_raw16_maskROI.tif",
+      "category": "raw16_with_outlines",
+      "bytes": 299737713,
+      "sha256": "1be047dce8a8354004231232b69f380dfe5959674b195ec69ab1c43a06cec0a0",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp17_19_nativeROI_raw16_maskROI.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp20_22_nativeROI_cells.csv",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 374191,
+      "sha256": "6089c984ddfb92c536763f12415ac6556ab4f1bd78ff46d5d3211646e6c7b213",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp20_22_nativeROI_cells.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp20_22_nativeROI_checks.json",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 1156,
+      "sha256": "283eacc68cd5f76e0319a52cda1d56ac0cab9919eab4665922c30b34bea5dc9c",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp20_22_nativeROI_checks.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp20_22_nativeROI_preview_Z136.png",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 465121,
+      "sha256": "49a5840828de2a79fefe2bf1d5d7a4f9d67b28aff9c0aacc960026a6b70773a8",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp20_22_nativeROI_preview_Z136.png"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp20_22_nativeROI_preview_Z136.png.verified.txt",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 90,
+      "sha256": "27296dadad165c49bff48c76093bdbe9fb3092779a758c1ec09f6f2eb25ef8bc",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp20_22_nativeROI_preview_Z136.png.verified.txt"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp20_22_nativeROI_raw16_maskROI.tif",
+      "category": "raw16_with_outlines",
+      "bytes": 287615601,
+      "sha256": "a67fc9c4a4a5121f9bd88f816f440ebf8df121e8119fd027c9f9815a019ceca5",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp20_22_nativeROI_raw16_maskROI.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp23_25_nativeROI_cells.csv",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 333560,
+      "sha256": "46a1a3ef8dd7cd64724a9a53611a37622fd01f980e1a7004d22d64ee849139c4",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp23_25_nativeROI_cells.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp23_25_nativeROI_checks.json",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 1156,
+      "sha256": "65ded4802abd967a089cf1831e3048e41722fb8213ab005bd820835241bff774",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp23_25_nativeROI_checks.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp23_25_nativeROI_preview_Z136.png",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 466579,
+      "sha256": "87928742274722f65758dad4b5fdbce305297817d0c35fc8077378e03f2f6c87",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp23_25_nativeROI_preview_Z136.png"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp23_25_nativeROI_preview_Z136.png.verified.txt",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 90,
+      "sha256": "9a262e67be907456dae34f8239af7bfd544d15d7f9c93a5e1f37ab5ff559f7a3",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp23_25_nativeROI_preview_Z136.png.verified.txt"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp23_25_nativeROI_raw16_maskROI.tif",
+      "category": "raw16_with_outlines",
+      "bytes": 287194929,
+      "sha256": "0cbaf4305651b89ec87cd4f1e38c299b13a7e98adaa0ba7a07d710cc3454b77e",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp23_25_nativeROI_raw16_maskROI.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp26_28_nativeROI_cells.csv",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 300153,
+      "sha256": "e9709eb8ff0128cf0eb939118706cbc8949092f3df684e2afdadfc3c7df80aed",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp26_28_nativeROI_cells.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp26_28_nativeROI_checks.json",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 1156,
+      "sha256": "48de3a9dc30ef44c3e0181a8300b2e53b8936e4c5cbf4994f843ab83248769da",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp26_28_nativeROI_checks.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp26_28_nativeROI_preview_Z136.png",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 478587,
+      "sha256": "41dcac35af67ee83f5f04ad1f277f125ac98e07fe838a62a9fdea35a02533333",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp26_28_nativeROI_preview_Z136.png"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp26_28_nativeROI_preview_Z136.png.verified.txt",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 90,
+      "sha256": "98cd977f3de117a60d6e6823dfbd1d565592b682b9f5d0d4333b73de9f4bb841",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp26_28_nativeROI_preview_Z136.png.verified.txt"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp26_28_nativeROI_raw16_maskROI.tif",
+      "category": "raw16_with_outlines",
+      "bytes": 284076224,
+      "sha256": "fb1b1bbb8ff3474ab1c7a5f0c21881056ce735d5446570befaa8587d4d265592",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp26_28_nativeROI_raw16_maskROI.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp29_30_nativeROI_cells.csv",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 185455,
+      "sha256": "178244e68fac04da57d3bf9a7e249360bffd67a9f67f68f7cbe2e61530850813",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp29_30_nativeROI_cells.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp29_30_nativeROI_checks.json",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 1101,
+      "sha256": "7797df6096e1b8f4bf85f6a43207f8197dffe06b0819bda0499ac7f0212537bf",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp29_30_nativeROI_checks.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp29_30_nativeROI_preview_Z136.png",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 468499,
+      "sha256": "d09ed907fd47268cf94304b57bf1a0059928086d6d5eed99a3fb73874f735a87",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp29_30_nativeROI_preview_Z136.png"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp29_30_nativeROI_preview_Z136.png.verified.txt",
+      "category": "segmentation_table_preview_checks",
+      "bytes": 90,
+      "sha256": "b886eee1664e98e967635cbf1418f1b1a090b9060fb471b4e55b4bcc69864f6a",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp29_30_nativeROI_preview_Z136.png.verified.txt"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/26110_Ch3_tp29_30_nativeROI_raw16_maskROI.tif",
+      "category": "raw16_with_outlines",
+      "bytes": 192625690,
+      "sha256": "5df3da508fa814b02ae02766345b8b715173c8a4e5ac95b66ce56c8a9b497484",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\26110_Ch3_tp29_30_nativeROI_raw16_maskROI.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/labels/26110_Ch3_tp11_13_nativeROI_labels.tif",
+      "category": "mask_ID_TIFF",
+      "bytes": 5162497,
+      "sha256": "2aed8b6c17aec9ea7c38d8d77fc9744c34c121a98bb321a31ec7c0faedb5d742",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\labels\\26110_Ch3_tp11_13_nativeROI_labels.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/labels/26110_Ch3_tp14_16_nativeROI_labels.tif",
+      "category": "mask_ID_TIFF",
+      "bytes": 4829009,
+      "sha256": "da4e469b25d8626eb9268ae6fe9621ad38e3fe0e41172bc8f732939496f84753",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\labels\\26110_Ch3_tp14_16_nativeROI_labels.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/labels/26110_Ch3_tp17_19_nativeROI_labels.tif",
+      "category": "mask_ID_TIFF",
+      "bytes": 4438433,
+      "sha256": "751c1b9089dadc492f3b1a208b9ecf53745771c51f9a17fc420002a20e71aa02",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\labels\\26110_Ch3_tp17_19_nativeROI_labels.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/labels/26110_Ch3_tp20_22_nativeROI_labels.tif",
+      "category": "mask_ID_TIFF",
+      "bytes": 4061809,
+      "sha256": "611594baf716cfc9ee4c92b39cd2969389339d3a1b473cf6dfb87c6a4c081053",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\labels\\26110_Ch3_tp20_22_nativeROI_labels.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/labels/26110_Ch3_tp23_25_nativeROI_labels.tif",
+      "category": "mask_ID_TIFF",
+      "bytes": 3736753,
+      "sha256": "e18566cfb22426e3c11d424bbfab42112fb515ed06f444228acb582d7aaf54b1",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\labels\\26110_Ch3_tp23_25_nativeROI_labels.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/labels/26110_Ch3_tp26_28_nativeROI_labels.tif",
+      "category": "mask_ID_TIFF",
+      "bytes": 3476097,
+      "sha256": "746e040c134451c339139e735ebb0faa42176985256df705f0d30dcc7c9a64fb",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\labels\\26110_Ch3_tp26_28_nativeROI_labels.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Ch3/labels/26110_Ch3_tp29_30_nativeROI_labels.tif",
+      "category": "mask_ID_TIFF",
+      "bytes": 2205546,
+      "sha256": "0c5baae4d26f387c2750fe75f786fe81d7f1732f5e0434a662021efe0433bc5c",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Ch3\\labels\\26110_Ch3_tp29_30_nativeROI_labels.tif"
+    },
+    {
+      "path": "segmentation_11_31_ROI/FINAL_QA.json",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 19479,
+      "sha256": "d3b9bcca8528456fa5de4a4cc8e6354b5ff1ce19522d7e0be96036f47611e556",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\FINAL_QA.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/OPEN_WITH_OUTLINES.md",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 932,
+      "sha256": "c9c101802430e032f5ee16bea1f3902f3ce83d6060cf3274558edebf8782dbb5",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\OPEN_WITH_OUTLINES.md"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Open_Ch2_tp11_13_with_outlines.ijm",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 267,
+      "sha256": "7f029f018ba9a421cd7c630421b3d6d32c799af1fd4d22366cc74b681d98a9ce",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Open_Ch2_tp11_13_with_outlines.ijm"
+    },
+    {
+      "path": "segmentation_11_31_ROI/Open_any_TIFF_with_outlines.ijm",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 238,
+      "sha256": "6c65c1718d4b3f788349b34625dec83e0f93b6bfcce9ea40967e3093175bf42c",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\Open_any_TIFF_with_outlines.ijm"
+    },
+    {
+      "path": "segmentation_11_31_ROI/README.md",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 1634,
+      "sha256": "f0786c6f01a542eb323f3c787dec4c48245975b4fa68cb4bcf82a332f8e0a700",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\README.md"
+    },
+    {
+      "path": "segmentation_11_31_ROI/TIFF_manifest.csv",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 4752,
+      "sha256": "cdb4ddc5f5903a19717c9ae1122f65621a079a4d8212c77e893fa825237eacf0",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\TIFF_manifest.csv"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/VerifyOutlined.class",
+      "category": "ImageJ_verification_code",
+      "bytes": 4372,
+      "sha256": "77fea709cb4e0578206cd7f668fec151e1b2568947dc5d6d657ba7f361ceaffc",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\VerifyOutlined.class"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/VerifyOutlined.java",
+      "category": "ImageJ_verification_code",
+      "bytes": 2864,
+      "sha256": "d4db5964e72567a8dc403b865fdee09dca3025112cc808fcad6882b64fb2673d",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\VerifyOutlined.java"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp11/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 6229233,
+      "sha256": "8cabb1be97497d89f5f7613445939bfcd3e3ba724b93893afe8df1b02fd4a777",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp11\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp11/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1058,
+      "sha256": "6dfb1a0257b4a785f18f1138c256ddeda1aa5140e40653792741ddc142be3791",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp11\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp12/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 5931445,
+      "sha256": "a24d39cbb64179d30d75ee7e7454d86603a3f65755c43194b7d682e66ec682a4",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp12\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp12/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1057,
+      "sha256": "1eb3b567d6260df217493e17a5a15e758c2392522a90ba5f53ae8641966ecf45",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp12\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp13/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 5631289,
+      "sha256": "bcec8a52881d806bbab17e45727c0d51b054cb5a1397292b9738d829a44ef0e5",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp13\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp13/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1059,
+      "sha256": "4d28ccc05cebde80810146fcedcf52b7b0e23338da4bfd5d2587f63a05973834",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp13\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp14/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 5559163,
+      "sha256": "9bb36f10060023f20e12207786d3d120184ba674b44b95628472f6df9b47b537",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp14\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp14/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1058,
+      "sha256": "7e7a7d460f390fa80bb8ed86e2822f7683346450741e074f3c3384007578a46a",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp14\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp15/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 5444156,
+      "sha256": "3762ecbc69e6df07b35304c1f8864741a858f66c68799e9f75a3c248d3bccfab",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp15\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp15/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1058,
+      "sha256": "32de0f7222d20b00908f27cd711384495fc4a9055d5c9d68beccae352f982f74",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp15\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp16/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 5126629,
+      "sha256": "099cfac60a1a89068e6004cf4f6177a7514ca86decf5be497c77dd353bbce874",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp16\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp16/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1057,
+      "sha256": "b096d386657b758533de9625bec2b1402f2bf48075bf1edcb5f3c31295ad058c",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp16\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp17/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 5028492,
+      "sha256": "2916babbbcb47d3b3db2173360fa8cc70653724ebf6843db9deb8966b2bf8c08",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp17\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp17/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1058,
+      "sha256": "471e7a1833425853cbfa6d63f86cffa65bd29d7f248ca89c371bdcf8318588ce",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp17\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp18/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 4900012,
+      "sha256": "a49b83020d45080f41b50d03f6263bcc2134e598ed0746583b42e3c16d2f1052",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp18\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp18/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1058,
+      "sha256": "5b08d1e02e025dfe1df211152c077a770d38894ecdb962ae7c2b6c57ed505fd5",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp18\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp19/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 4684877,
+      "sha256": "5dba7c42f38c0432ed1f13f2f87b63b33f78a88ed941ae4e7e4cc5fbcb95d869",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp19\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp19/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1177,
+      "sha256": "6e1750e76aa3df1c7aedf13c7e556d590a33e6ea1851308835531b1472b081c2",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp19\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp20/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 4424182,
+      "sha256": "6420d47afc3b3b0c0bd904eb95536cda769e68c1e5ca17f5d9d6faa6bf234f90",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp20\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp20/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1189,
+      "sha256": "3b54529b089cbd26419c0bcc9afd968cd1e78cdace76c6feb7756d8573d4dccb",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp20\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp21/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 4342039,
+      "sha256": "4df13a39faf9a30e6333aa74a7a1937a2868b606f6406ee968669fe8273e2f70",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp21\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp21/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1189,
+      "sha256": "1ec1094017bb74cb61097c689483e46a64fb7c101a75194d40a825b27dbffe3c",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp21\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp22/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 4180925,
+      "sha256": "8a9a95ccfb0071b4bd98b50d1fee616d9d82e840605eaaf219e34a4fd63fad0a",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp22\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp22/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1190,
+      "sha256": "6f6d21d69caee801311b823df8311356186f01a87d17adeab27b029b6c2fa6ca",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp22\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp23/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 4048418,
+      "sha256": "2101f1f13c3f02a63d61b477f0e7090a8d558f80209414f9807d5625639ccf45",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp23\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp23/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1190,
+      "sha256": "76553c1221ac600f520dc252e486b54a11b7f1d64f4ed6f0919f8fca683cc63b",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp23\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp24/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 3937027,
+      "sha256": "9dfd95fa6c8e88c35542047969dd2aa480e703425fb5ae627452bc275b164b03",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp24\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp24/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1189,
+      "sha256": "629a2fdb8e85a03a16d9056cd2f11340fd230cac4f65f3e4bf151297f91033dd",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp24\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp25/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 3774482,
+      "sha256": "0bd959da01ae3f3b64404870221934ac01f48f5b38bb740f0c14ca94c35ea5b4",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp25\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp25/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1179,
+      "sha256": "ed15f9c31be9bfa9f0dc76b6fa7bb9cce1f44f28cdd43937301219311461e389",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp25\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp26/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 3716200,
+      "sha256": "9120e5ea35ef005550f7d0a8475a5674c19fafa080a12680ae68c144cc9122fa",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp26\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp26/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1190,
+      "sha256": "4803c378239224cb410426642492eecf7865a80935a67766b4148cf3d3a0c5c0",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp26\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp27/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 3596260,
+      "sha256": "d3190db515a4f0981c22dff6c33c9842e38b3000a655732d9bf99429dd011662",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp27\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp27/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1190,
+      "sha256": "9872b88f1c5379c630ee5182f60414dcb09a21dc40d5f1149fc8a5528200e58b",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp27\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp28/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 3478542,
+      "sha256": "69ec4f2da30f3068fdaa66e54bc72973cbeec042f1bb73a328ed952f9ae1f0b9",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp28\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp28/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1189,
+      "sha256": "f6c4cfc3bf0e695f845a1d2def54e316fd378115f9426524ec5299073436dbdc",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp28\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp29/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 3404992,
+      "sha256": "2dcf16947254f01d161d8efc343ba792d269b85dab9d5b13227176740df8d1f3",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp29\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp29/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1189,
+      "sha256": "446e5eecb2970dafcc19e8d16389297507f7dfa4e27ad8d0d62aefc550ebf48c",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp29\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp30/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 3283209,
+      "sha256": "02ab2b7b008e3a296580c15aaefb22f25b0ced8d40ea8e6512c5873de20b1cc0",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp30\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch2_tp30/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1190,
+      "sha256": "615b682956488d8accf7145c36b567d31d43895a61025a4b29d73b4529e55794",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch2_tp30\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp11/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 14224832,
+      "sha256": "7b335342a5d2057cc7d511556f730725630143bfbe5b480fc3ddabaebe5752b2",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp11\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp11/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1042,
+      "sha256": "1f82dc570af1510984ab40fcea06eb854bc7c88cc9be537c298bc857648ecbec",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp11\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp12/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 13808606,
+      "sha256": "7ed140dea87c91d83633322da198c4eee4a523b904ca21ec76e5721bd6c50487",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp12\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp12/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1042,
+      "sha256": "d5a0393f8f54de1348efa5f7cedaf22558afc52bfb9978859bf6887a2da746ef",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp12\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp13/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 13293212,
+      "sha256": "e8355e4847cd2f5916bdd0b98752b2b206ac6ceabfb18ea93812d0cd36b6d48e",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp13\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp13/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1062,
+      "sha256": "d77e449c1e8c0a625c5205dca622c8881e8bd3c813712c973e66f1df229d892d",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp13\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp14/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 12751411,
+      "sha256": "505f835d1412d7d8e6d9deeafe5a425606874770972651dcbd61b32a0a49a086",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp14\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp14/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1042,
+      "sha256": "a5ad7c1014acf1554788d682701e090d7029dd689f8abee15f474188bf6e48bb",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp14\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp15/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 12312705,
+      "sha256": "162e23d6156687fbe5c96f348be575a2cddd0a734d1b147dfa4694662507ef19",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp15\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp15/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1042,
+      "sha256": "ee1854a9d2d87eb4d6cab3278f06de1549a7acd47f77e59822b38d493b1d410d",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp15\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp16/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 11789467,
+      "sha256": "405b850789f49606883594f37de04dd6bcf19b1a2978ab490dfaaf9168a348d3",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp16\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp16/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1012,
+      "sha256": "01fc14195ac0b4cdc6a0e07ee95bfc8c77b232f60a549ab5f132d6f808ea78ca",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp16\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp17/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 11189179,
+      "sha256": "16457fe6149dd2d0bdb0632fbbf953dec0c609404934941641571f70536b8eb3",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp17\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp17/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1042,
+      "sha256": "a778222fd24b4e9e6a58fef2f0bf7f476b5e64b68c8a8e1d86a0a9fc2c5704fe",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp17\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp18/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 10719909,
+      "sha256": "21b4598cf62085101044ff98148b210d2b89c6bc0753829a9f923479a79b95fa",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp18\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp18/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1041,
+      "sha256": "7d196eff62f4912e83ec9756e93e6c2355194ea2d6c569045642f87922f0b55d",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp18\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp19/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 10159600,
+      "sha256": "ffd11b0461fee9cd7dffbffa08e1ba34cf14c3947840192d6f7d249ba56700ba",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp19\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp19/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1042,
+      "sha256": "8d8fb034b5537beb04a43b8148b0d3143797b437a77b3b8dd56c84d094178192",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp19\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp20/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 9713531,
+      "sha256": "9e4c05b93b06fe5cdec2c287835c9aaa53e17ac5f0dc9feae87a782d96465d9d",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp20\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp20/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1181,
+      "sha256": "dd7e08b242d2366c4e68075dfc678a9160c608428b12cc5e36a269aff5985cc2",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp20\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp21/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 9432945,
+      "sha256": "26ea4e16752525616d2e4b9c48f48ce231bbb6b88eb2aac5b8323f1516c909d1",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp21\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp21/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1013,
+      "sha256": "d6a4fe69d15cd3637c455d55a48ed4b0ebd566519f82caa4510e639a4c2208c1",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp21\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp22/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 8902146,
+      "sha256": "a51014294641ad06cdc1c6f0ec21b1de627fff0012d481c3f681c7b5b94adcad",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp22\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp22/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1173,
+      "sha256": "797a5dcced4460ca5ab823beff127c2acd58d5fe783a6b7c9bc022eb2f78653a",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp22\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp23/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 8461527,
+      "sha256": "7583d2ec222e54ad4078aa23d263b7b41b8e3411ba1fc7ef7539124339102d13",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp23\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp23/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1173,
+      "sha256": "6832e37d2cfec14745dfbe24d9431727d86103193c0a6c675479778cd6ddb00a",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp23\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp24/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 8130265,
+      "sha256": "362bf548d7984d280c8f192f1ea228305ce2833f9e87f0d961cde6e6c0b7a708",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp24\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp24/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1193,
+      "sha256": "e1d80d157e2e8449b866a1d5ca5a05a5cd42b6a0aadab6c124e51ecd478ba150",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp24\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp25/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 7785818,
+      "sha256": "b4b0d93050ba7a46e6a269e30fd8f83e445c4d9b3187eae13fc194830cd9e032",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp25\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp25/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1160,
+      "sha256": "e2105b02dce439ca07bd99deaf4a3a471226b7005eb033c47ba9bc9877dc5bcf",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp25\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp26/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 7488597,
+      "sha256": "87befb110dcdd5b0db4fce1a2a26f1e89a9c97c4e9ee24952983780853a73e44",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp26\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp26/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1173,
+      "sha256": "cbe87766982677186d99e45b3a151655998b1f304e1f34e09c5f747d28948480",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp26\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp27/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 7143774,
+      "sha256": "c2c5ebd53c0efff22c6731977a38a55f26529338bd5cec664ae6962d8a789091",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp27\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp27/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1171,
+      "sha256": "4f25ca922d4b8f13e3c83df00203ac25c6f803f1c84f5a525ccd210742291c5e",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp27\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp28/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 6887777,
+      "sha256": "d2cdf22dba1938d6c49551783d10760668184f8a820f3d696dffd25169fca2ea",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp28\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp28/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1172,
+      "sha256": "e63862bbb546663064c24040225b3940a4e5697769938d4429f55bf0c6b12cc1",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp28\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp29/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 6640263,
+      "sha256": "1ceaf22925fa1cacbc30dab39537b84367a43c21e5bc6e026642fbd3269de4f2",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp29\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp29/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1143,
+      "sha256": "2d519fc5cd93cbf7d501f16fea700fcd87363694255e1f9859d2e911a57cc814",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp29\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp30/objects.pkl",
+      "category": "native_mask_objects",
+      "bytes": 6448610,
+      "sha256": "d4bc123c4bccb14c26e62315b9028907ab62e2284a396a4715b2a46a93d3dc2a",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp30\\objects.pkl"
+    },
+    {
+      "path": "segmentation_11_31_ROI/_work/ch3_tp30/result.json",
+      "category": "native_mask_objects",
+      "bytes": 1165,
+      "sha256": "8a33fdb0f48e0d1c058a69f734af388bf171daf1ad8f6cd4c9134ca48b0cc303",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\_work\\ch3_tp30\\result.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/display_ranges.json",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 334,
+      "sha256": "8f83912878e815c69ce1849cf704619108a1d4945b04f314b904fe36c0234bc1",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\display_ranges.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/exports_complete.json",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 1156,
+      "sha256": "39d44944e09f0c5299d3865329243f0c59d1eba6bdcdb99d8974c4b67821f5d0",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\exports_complete.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/final_audit.py",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 5190,
+      "sha256": "006ba4310091c29be16f57de0a08fa8ec2df30e8c60173125b8a8b8aaac42f6c",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\final_audit.py"
+    },
+    {
+      "path": "segmentation_11_31_ROI/memory_storage_equivalence.json",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 233,
+      "sha256": "342e40649675a8c2cb470ee8fa9c556492e8f8ad617ccb99442ec0ccccf71852",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\memory_storage_equivalence.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/monitor.py",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 1127,
+      "sha256": "20e8b1399e91db69133cd75519dc08c7f372b54e5f355b89a2984d5971853f29",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\monitor.py"
+    },
+    {
+      "path": "segmentation_11_31_ROI/outline_export.py",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 12054,
+      "sha256": "76d520835b92671f8bc69a5ff2fe62bd7ed10c2580756eed0b81d11a299e1b1c",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\outline_export.py"
+    },
+    {
+      "path": "segmentation_11_31_ROI/remove_display_roi.py",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 3872,
+      "sha256": "937b6b3a06e3cab6dff174f6f6f6dd9476b53a5d9ed2ee644dc0445283e5990a",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\remove_display_roi.py"
+    },
+    {
+      "path": "segmentation_11_31_ROI/run_exports.py",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 2952,
+      "sha256": "9835ffc8473d7e70f93662f8f39754b92d7f48ea089d6727caff1191b5622b4b",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\run_exports.py"
+    },
+    {
+      "path": "segmentation_11_31_ROI/run_segmentation.py",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 4945,
+      "sha256": "55c05d82388088fa09c1f13e80388aaa7041e957a9ed7a348921ce6adde808da",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\run_segmentation.py"
+    },
+    {
+      "path": "segmentation_11_31_ROI/segment_worker.py",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 7822,
+      "sha256": "6b474c80724798353926efccf383215e07a4d23cdc5accd99db131315f145775",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\segment_worker.py"
+    },
+    {
+      "path": "segmentation_11_31_ROI/segmentation_complete.json",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 51709,
+      "sha256": "9014f2603c88448c487135685560d86fb06b272a8068439f98f4a6c44ae7210f",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\segmentation_complete.json"
+    },
+    {
+      "path": "segmentation_11_31_ROI/unify_outline_style.py",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 4513,
+      "sha256": "a2037ce52c1aa470f44e76492e1498d459df47b68218ead185a116dcaafff5f4",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\unify_outline_style.py"
+    },
+    {
+      "path": "segmentation_11_31_ROI/verify_memory_storage.py",
+      "category": "segmentation_code_and_metadata",
+      "bytes": 1322,
+      "sha256": "021cfeb6dd3897c3b11f411cb6edaaef75219f1e8910400c33dfb1293c83e4e3",
+      "source": "D:\\CellSorting_Ray\\26110\\segmentation_11_31_ROI\\verify_memory_storage.py"
+    },
+    {
+      "path": "DATASET.json",
+      "category": "documentation",
+      "bytes": 793,
+      "sha256": "7b6c211e06249415f4a172381b858113e5403a9648f61b63e79ccab5693fa301",
+      "source": "generated package documentation/code"
+    },
+    {
+      "path": "README.md",
+      "category": "documentation",
+      "bytes": 1931,
+      "sha256": "1eac2ea32a7fc6563e5b68198e84dda386a94193df903fcfd9b2fc627e7d87f3",
+      "source": "generated package documentation/code"
+    },
+    {
+      "path": "VERIFY_PACKAGE.py",
+      "category": "portable_integrity_code",
+      "bytes": 555,
+      "sha256": "0ff0741f01d9f1a94dd1b45b7bb5fcf96c52e70d11d955c383447999e21d28a6",
+      "source": "generated package documentation/code"
+    },
+    {
+      "path": "code/README.md",
+      "category": "documentation",
+      "bytes": 1604,
+      "sha256": "09b643b6a6a2d6072a81e030689ead4bc27ebdebd6f47e8e3a045d603054775b",
+      "source": "generated package documentation/code"
+    },
+    {
+      "path": "code/rebuild_html.py",
+      "category": "portable_rebuild_code",
+      "bytes": 767,
+      "sha256": "2a6fd48da9793404f0307cf0cde4f0095f6bdc42da3910edbbf2da8e19632a6d",
+      "source": "generated package documentation/code"
+    },
+    {
+      "path": "code/requirements_main.txt",
+      "category": "environment",
+      "bytes": 122,
+      "sha256": "5ed694098b70b53e6325021e3ad8bf4af482eee8bdf1e2c32c8c9b2626948da3",
+      "source": "generated package documentation/code"
+    },
+    {
+      "path": "code/requirements_tracking.txt",
+      "category": "environment",
+      "bytes": 114,
+      "sha256": "422952b33b70a2937e497e86631172e4e5d34611de1ccfa1adf72b99bc427ef5",
+      "source": "generated package documentation/code"
+    },
+    {
+      "path": "code/ui_snapshots/pointcloud.template.html",
+      "category": "current_UI_source",
+      "bytes": 4922,
+      "sha256": "958a3ae5de3c1212969d02fcf4a2a25900f6c5ad230807210c935538e459888b",
+      "source": "generated package documentation/code"
+    },
+    {
+      "path": "code/ui_snapshots/trajectory.template.html",
+      "category": "current_UI_source",
+      "bytes": 9790,
+      "sha256": "039c997701d5b8f06211a5ba82d3a4920139b10ab831cf2d042a001c1a206c26",
+      "source": "generated package documentation/code"
+    },
+    {
+      "path": "code/vendor/pointcloud.plotly.min.js",
+      "category": "Plotly_JS_used_in_delivered_HTML",
+      "bytes": 3632294,
+      "sha256": "2bb0ab3e84e5576e43f607849081f2ddb390259c57382914742cf1e110e62973",
+      "source": "generated package documentation/code"
+    },
+    {
+      "path": "code/vendor/trajectory.plotly.min.js",
+      "category": "Plotly_JS_used_in_delivered_HTML",
+      "bytes": 3632286,
+      "sha256": "9149311f92f3dd98a97a82b8a0fb1e162b0a7cdfffa6461d2176a82b4185efd1",
+      "source": "generated package documentation/code"
+    }
+  ]
+}

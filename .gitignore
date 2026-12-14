@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.tif
+*.tiff
+*.zip
+*.zip.[0-9][0-9][0-9]
+*.tmp
+sea-urchin/source_materials/
+sea-urchin/code/tools/

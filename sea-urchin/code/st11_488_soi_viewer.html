@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ST11 · 488 Volume &amp; MIP</title>
+<style>
+:root{color-scheme:dark;background:#0b1118;color:#dfeaf1;font:14px system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:10px 20px;flex-wrap:wrap;padding:11px 16px;background:#121d27}
+h1{font-size:17px;font-weight:600;margin:0 auto 0 0}
+label{display:flex;align-items:center;gap:7px;white-space:nowrap}
+#projectionControls{display:flex;align-items:center;gap:10px 20px;flex-wrap:wrap}
+input{accent-color:#74e6ba}
+output{min-width:3ch;font-variant-numeric:tabular-nums}
+button{font:inherit;background:#1e303e;color:inherit;border:1px solid #475d6b;border-radius:5px;padding:6px 9px}
+main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1px;background:#33434e;position:relative}
+#compareHint{position:absolute;z-index:1;left:12px;bottom:10px;padding:5px 8px;background:#121d27e8;border-radius:4px;color:#dfeaf1;pointer-events:none}
+#volumeFrame{display:block;width:100%;height:100%;border:0}
+#volumeStatus{position:absolute;top:14px;left:16px;margin:0;color:#c0d3df}
+section{position:relative;min-width:0;min-height:0;overflow:hidden;background:#0b1118}
+h2{position:absolute;z-index:1;margin:9px 12px;font-size:13px;font-weight:500;color:#bdccd8;pointer-events:none}
+.view{position:absolute;inset:0}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+#status{position:absolute;z-index:2;margin:35px 12px;color:#c0d3df}
+@media(max-width:680px){main{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header>
+  <h1>ST11 · 488 Volume &amp; MIP</h1>
+  <div id="projectionControls">
+    <label><input id="showVoronoi" type="checkbox" checked disabled>Voronoi</label>
+    <button id="reset" disabled>Reset surface</button>
+  </div>
+</header>
+<main>
+  <p id="status" role="status">Loading surface…</p>
+  <section id="volumePanel">
+    <p id="volumeStatus" role="status">Loading original 3D…</p>
+    <iframe id="volumeFrame" title="ST11 original 488 volume and slices" sandbox="allow-scripts"></iframe>
+  </section>
+  <section id="surfacePanel">
+    <h2>Surface MIP</h2><div id="whole" class="view"></div>
+    <output id="compareHint">Click the surface to locate its source slice.</output>
+  </section>
+</main>
+<script id="rawVolumeData" type="application/octet-stream">__RAW_VOLUME_GZIP__</script>
+<script>__LIBRARIES__</script>
+<script>
+const modelPacked = "__MODEL__";
+const atlasURL = "data:image/png;base64,__ATLAS__";
+const membraneAtlasBase64 = "__MEMBRANE_ATLAS__";
+__RUNTIME__
+</script>
+</body>
+</html>

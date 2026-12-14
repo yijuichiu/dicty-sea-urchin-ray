@@ -1,0 +1,53 @@
+{
+  "note": "Sampled fingerprint, not full-file SHA256. Sources opened read-only.",
+  "files": [
+    {
+      "path": "C:\\Users\\User\\Desktop\\\u5206\u5b50\u7814\u7a76\\UCSD\\VAE\\OneDrive_2026-10-15\\PFA with Artificial Sea Salt\\st-11_fixed-salty-PFA_full-stack_405.tif",
+      "bytes": 1782685305,
+      "mtime_ns": 1792104862563413500,
+      "sha256_first_and_last_1MiB_only": "ef2503b992e1e7a5a0d671ac02b5581954bf6bcc54b0deba89fef5b263c7e88b"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\\u5206\u5b50\u7814\u7a76\\UCSD\\VAE\\OneDrive_2026-10-15\\PFA with Artificial Sea Salt\\st-11_fixed-salty-PFA_full-stack_488.tif",
+      "bytes": 1782685305,
+      "mtime_ns": 1792104905748174900,
+      "sha256_first_and_last_1MiB_only": "3191665eb6aac1560aa41a7b78904931f20849bda5b42bb02d2694f36413e783"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\\u5206\u5b50\u7814\u7a76\\UCSD\\VAE\\OneDrive_2026-10-15\\PFA with Artificial Sea Salt\\st-12_fixed-salty-PFA_full-stack_405.tif",
+      "bytes": 1473007305,
+      "mtime_ns": 1792104939729591000,
+      "sha256_first_and_last_1MiB_only": "ef2884ceb8bf33b39f9e0846cfc8d2a29a6af96bee5191ba2c3bd34e1fee9dd7"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\\u5206\u5b50\u7814\u7a76\\UCSD\\VAE\\OneDrive_2026-10-15\\PFA with Artificial Sea Salt\\st-12_fixed-salty-PFA_full-stack_488.tif",
+      "bytes": 1473007305,
+      "mtime_ns": 1792104974472193800,
+      "sha256_first_and_last_1MiB_only": "322e06207ac55babbf6222cfb18d3a9ddead237f2badb7161e43ad7364625b0c"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\\u5206\u5b50\u7814\u7a76\\UCSD\\VAE\\OneDrive_2026-10-15\\PFA with Artificial Sea Salt\\st-13_fixed-salty-PFA_full-stack_405.tif",
+      "bytes": 2245181705,
+      "mtime_ns": 1792105032914456500,
+      "sha256_first_and_last_1MiB_only": "172ad692124a353b5771441f91f6d210f7e73e8536c4d3e9de341b702237ded8"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\\u5206\u5b50\u7814\u7a76\\UCSD\\VAE\\OneDrive_2026-10-15\\PFA with Artificial Sea Salt\\st-13_fixed-salty-PFA_full-stack_488.tif",
+      "bytes": 2245181705,
+      "mtime_ns": 1792105088927274500,
+      "sha256_first_and_last_1MiB_only": "ea6ca1841aa5cf610c63d4a438c304465585dcb44d8190613f319e491d81d507"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\\u5206\u5b50\u7814\u7a76\\UCSD\\VAE\\OneDrive_2026-10-15\\PFA with Artificial Sea Salt\\st-14_fixed-salty-PFA_full-stack_405.tif",
+      "bytes": 1489793705,
+      "mtime_ns": 1792105128310745500,
+      "sha256_first_and_last_1MiB_only": "28b2b51b6d41a25c92a6590fccb7de9556e0c7ca8375171750566d5cf63aa6bf"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\\u5206\u5b50\u7814\u7a76\\UCSD\\VAE\\OneDrive_2026-10-15\\PFA with Artificial Sea Salt\\st-14_fixed-salty-PFA_full-stack_488.tif",
+      "bytes": 1489793705,
+      "mtime_ns": 1792105169349687500,
+      "sha256_first_and_last_1MiB_only": "3adce4c07fcfc4220ace79187e7489734dfd47e556d379abf899361ba87eb6eb"
+    }
+  ]
+}

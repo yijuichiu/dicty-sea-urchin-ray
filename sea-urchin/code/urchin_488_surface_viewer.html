@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+:root{color-scheme:dark;background:#0b1118;color:#dfeaf1;font:14px system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap;padding:12px 18px;background:#121d27}
+h1{font-size:18px;font-weight:600;margin:0 auto 0 0}
+label{display:flex;gap:8px;align-items:center;white-space:nowrap}
+input{accent-color:#74e6ba;width:clamp(75px,17vw,180px)}
+output{min-width:2ch;font-variant-numeric:tabular-nums}
+button{background:#1e303e;color:inherit;border:1px solid #475d6b;border-radius:5px;padding:6px 10px}
+main{flex:1;min-height:0;position:relative;overflow:hidden}
+canvas{display:block;outline:none;cursor:grab}canvas:active{cursor:grabbing}
+#status{position:absolute;top:16px;left:18px;color:#c0d3df;margin:0}
+</style>
+</head>
+<body>
+<header>
+  <h1>__TITLE__</h1>
+  <label for="black">Black level <input id="black" type="range" min="0" max="100" disabled><output id="value"></output></label>
+  <button id="reset" disabled>Reset view</button>
+</header>
+<main id="view"><p id="status" role="status">Loading surface…</p></main>
+<script>__LIBRARIES__</script>
+<script>
+const model = __MODEL__;
+const atlasURL = 'data:image/png;base64,__ATLAS__';
+const byId = id => document.getElementById(id);
+const decode = (packed, Type) => new Type(Uint8Array.from(atob(packed), c => c.charCodeAt(0)).buffer);
+
+async function showSurface() {
+  const view = byId('view');
+  const raw = decode(model.vertices, Float32Array);
+  const normalArray = decode(model.normals, Float32Array);
+  const indices = decode(model.faces, Uint32Array);
+  const uv = decode(model.uv, Float32Array);
+  const positions = new Float32Array(indices.length * 3);
+  const normals = new Float32Array(positions.length);
+  for (let i = 0; i < indices.length; i++) {
+    const start = indices[i] * 3;
+    positions.set(raw.subarray(start, start + 3), i * 3);
+    normals.set(normalArray.subarray(start, start + 3), i * 3);
+  }
+  const geometry = new THREE.BufferGeometry();
+  geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+  geometry.setAttribute('normal', new THREE.BufferAttribute(normals, 3));
+  geometry.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+  geometry.center();
+  geometry.computeBoundingSphere();
+  const radius = geometry.boundingSphere.radius;
+  const texture = await new THREE.TextureLoader().loadAsync(atlasURL);
+  texture.generateMipmaps = false;
+  texture.minFilter = THREE.LinearFilter;
+  texture.magFilter = THREE.LinearFilter;
+
+  const renderer = new THREE.WebGLRenderer({antialias:true});
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1,1.75));
+  if (texture.image.width > renderer.capabilities.maxTextureSize) throw Error('GPU texture limit is too small.');
+  renderer.domElement.setAttribute('aria-label','Rotatable 488 surface fluorescence');
+  view.appendChild(renderer.domElement);
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color('#0b1118');
+  const camera = new THREE.OrthographicCamera(-radius,radius,radius,-radius,.01,radius*12);
+  const controls = new OrbitControls(camera,renderer.domElement);
+  controls.screenSpacePanning = true;
+
+  const uniforms = {
+    atlas:{value:texture},
+    low:{value:model.levels[0]/255},
+    high:{value:model.levels[1]/255}
+  };
+  scene.add(new THREE.Mesh(geometry, new THREE.ShaderMaterial({
+    side:THREE.DoubleSide, uniforms,
+    vertexShader:`
+      varying vec2 spot;
+      varying vec3 n;
+      void main(){
+        spot = uv;
+        n = normalize(normalMatrix * normal);
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0);
+      }`,
+    fragmentShader:`
+      uniform sampler2D atlas;
+      uniform float low,high;
+      varying vec2 spot;
+      varying vec3 n;
+      void main(){
+        float raw = texture2D(atlas,spot).r;
+        float intensity = pow(clamp((raw-low)/max(high-low,0.001),0.0,1.0),.85);
+        float diffuse = abs(dot(normalize(n),normalize(vec3(.36,.52,.78))));
+        vec3 base = vec3(.06,.083,.097) * (.65 + .7*diffuse);
+        vec3 green = vec3(.22,1.0,.56) * intensity * (.73 + .27*diffuse);
+        gl_FragColor = vec4(clamp(base + green,0.0,1.0),1.0);
+      }`
+  })));
+  const render = () => renderer.render(scene,camera);
+  function reset() {
+    if (model.camera) {
+      camera.position.fromArray(model.camera.position).normalize().multiplyScalar(2.7*radius);
+      camera.up.fromArray(model.camera.up);
+    } else {
+      camera.position.set(.84*radius,-1.0*radius,2.4*radius);
+      camera.up.set(0,-1,0);
+    }
+    controls.target.set(0,0,0);
+    camera.zoom = 1;
+    camera.updateProjectionMatrix();
+    controls.update();
+    render();
+  }
+  function resize() {
+    const width=Math.max(1,view.clientWidth);
+    const height=Math.max(1,view.clientHeight);
+    renderer.setSize(width,height);
+    const aspect=width/height;
+    const half=radius*1.03/Math.min(1,aspect);
+    camera.left=-half*aspect;
+    camera.right=half*aspect;
+    camera.top=half;
+    camera.bottom=-half;
+    camera.updateProjectionMatrix();
+    render();
+  }
+  controls.addEventListener('change',render);
+  const black=byId('black');
+  const value=byId('value');
+  black.max=Math.min(100,Math.floor(model.levels[1])-1);
+  black.value=model.levels[0];
+  value.value=black.value;
+  black.addEventListener('input',()=>{
+    uniforms.low.value=Number(black.value)/255;
+    value.value=black.value;
+    render();
+  });
+  byId('reset').addEventListener('click',reset);
+  black.disabled=byId('reset').disabled=false;
+  new ResizeObserver(resize).observe(view);
+  reset();
+  resize();
+  byId('status').hidden=true;
+}
+showSurface().catch(error=>{byId('status').textContent=error.message;console.error(error);});
+</script>
+</body>
+</html>
+

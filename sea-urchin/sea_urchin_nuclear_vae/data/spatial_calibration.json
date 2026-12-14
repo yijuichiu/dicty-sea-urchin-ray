@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "length_unit": "um",
+  "source_voxel_zyx_um": [1.0, 0.260000057, 0.260000057],
+  "segmentation_voxel_zyx_um": [1.0, 0.520000114, 0.520000114],
+  "source_xy_bin_for_segmentation": 2,
+  "source_z_bin_for_segmentation": 1,
+  "source_coordinate_origin": "Center of the first source voxel is coordinate zero on each axis; x/y/z remain original TIFF pixel/slice indices.",
+  "volume_definition": "Segmented mask voxel count multiplied by segmentation voxel volume; this is a segmentation-based estimate, not independently validated biological volume.",
+  "provenance": {
+    "z_spacing": "User reported: 剛才得知z spacing是1mu m",
+    "reported_client_date": "2026-10-22",
+    "timezone": "America/Los_Angeles",
+    "xy_spacing": "Previously extracted source TIFF XY calibration, approximately 0.26 um/pixel",
+    "applied_stack_ids": ["st-11", "st-12", "st-13", "st-14"],
+    "scope": "Applied to the current batch from the user's new information; original source TIFF metadata is not rewritten."
+  },
+  "model_update": "Post-hoc spatial calibration only. Existing pixel arrays, segmentation, VAE weights, posterior means and PCA coordinates remain unchanged. The VAE was trained on the native anisotropic grid; it was not resampled to isotropic voxels."
+}

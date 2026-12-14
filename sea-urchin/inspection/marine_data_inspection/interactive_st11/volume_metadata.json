@@ -1,0 +1,235 @@
+{
+  "sample_id": "st-11",
+  "format": "gzip-compressed raw uint8 RG8",
+  "dim_xyz": [
+    512,
+    512,
+    213
+  ],
+  "shape_zyxc": [
+    213,
+    512,
+    512,
+    2
+  ],
+  "source_shape_zyx": [
+    425,
+    2048,
+    2048
+  ],
+  "channels": [
+    "405",
+    "488"
+  ],
+  "channel_index": {
+    "0": "405",
+    "1": "488"
+  },
+  "axis_order": "ZYXC",
+  "memory_order": "C",
+  "dtype": "uint8",
+  "byte_offset_formula": "(((z * 512 + y) * 512 + x) * 2 + c)",
+  "xy_um_source": 0.260000057,
+  "xy_um_proxy": 1.040000228,
+  "z_spacing": null,
+  "z_spacing_unit": "um",
+  "z_spacing_status": "unknown",
+  "downsampling": {
+    "method": "arithmetic mean",
+    "factor_zyx": [
+      2,
+      4,
+      4
+    ],
+    "source_z_planes_included": 425,
+    "source_z_indices": [
+      0,
+      424
+    ],
+    "proxy_z_planes": 213,
+    "last_z_source_indices": [
+      424
+    ],
+    "last_z_block_depth": 1,
+    "description": "All 425 source Z planes, paired in order; singleton last plane. 4x4 XY blocks, no projection or max pooling.",
+    "quantization": "One final numpy.rint (nearest-even) rounding of arithmetic means to uint8; no intermediate rounding"
+  },
+  "range": {
+    "uint8_domain": [
+      0,
+      255
+    ],
+    "source_per_channel": [
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ]
+    ],
+    "proxy_per_channel": [
+      [
+        2,
+        255
+      ],
+      [
+        2,
+        255
+      ]
+    ],
+    "unquantized_proxy_means_per_channel": [
+      [
+        2.5,
+        255.0
+      ],
+      [
+        2.03125,
+        255.0
+      ]
+    ]
+  },
+  "sourcepaths": [
+    "C:\\Users\\User\\Desktop\\\u5206\u5b50\u7814\u7a76\\UCSD\\VAE\\OneDrive_2026-10-15\\PFA with Artificial Sea Salt\\st-11_fixed-salty-PFA_full-stack_405.tif",
+    "C:\\Users\\User\\Desktop\\\u5206\u5b50\u7814\u7a76\\UCSD\\VAE\\OneDrive_2026-10-15\\PFA with Artificial Sea Salt\\st-11_fixed-salty-PFA_full-stack_488.tif"
+  ],
+  "raw_bytes": 111673344,
+  "gzip_bytes": 23567580,
+  "raw_sha256": "c08a2a9ebb9a1f43b2e1e3a839c85e466de44ac6a1ebcdd2657e704fb6312946",
+  "gzip_sha256": "efba42f93cc8871137e23e1238e3de0da6e74599cd2a80abb7174e96c86b7e58",
+  "verification": {
+    "saved_gzip_roundtrip": true,
+    "pack_order_verified": true,
+    "mean_and_byte_offset_checks": [
+      {
+        "proxy_zyxc": [
+          106,
+          256,
+          256,
+          0
+        ],
+        "source_mean": 4.34375,
+        "stored_uint8": 4,
+        "raw_byte_offset": 55837184,
+        "source_block_shape_zyx": [
+          2,
+          4,
+          4
+        ]
+      },
+      {
+        "proxy_zyxc": [
+          106,
+          256,
+          256,
+          1
+        ],
+        "source_mean": 4.6875,
+        "stored_uint8": 5,
+        "raw_byte_offset": 55837185,
+        "source_block_shape_zyx": [
+          2,
+          4,
+          4
+        ]
+      },
+      {
+        "proxy_zyxc": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "source_mean": 5.40625,
+        "stored_uint8": 5,
+        "raw_byte_offset": 0,
+        "source_block_shape_zyx": [
+          2,
+          4,
+          4
+        ]
+      },
+      {
+        "proxy_zyxc": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "source_mean": 4.28125,
+        "stored_uint8": 4,
+        "raw_byte_offset": 1,
+        "source_block_shape_zyx": [
+          2,
+          4,
+          4
+        ]
+      },
+      {
+        "proxy_zyxc": [
+          212,
+          256,
+          256,
+          0
+        ],
+        "source_mean": 4.6875,
+        "stored_uint8": 5,
+        "raw_byte_offset": 111411712,
+        "source_block_shape_zyx": [
+          1,
+          4,
+          4
+        ]
+      },
+      {
+        "proxy_zyxc": [
+          212,
+          256,
+          256,
+          1
+        ],
+        "source_mean": 5.125,
+        "stored_uint8": 5,
+        "raw_byte_offset": 111411713,
+        "source_block_shape_zyx": [
+          1,
+          4,
+          4
+        ]
+      },
+      {
+        "proxy_zyxc": [
+          69,
+          143,
+          355,
+          0
+        ],
+        "source_mean": 5.03125,
+        "stored_uint8": 5,
+        "raw_byte_offset": 36323014,
+        "source_block_shape_zyx": [
+          2,
+          4,
+          4
+        ]
+      },
+      {
+        "proxy_zyxc": [
+          69,
+          143,
+          355,
+          1
+        ],
+        "source_mean": 4.6875,
+        "stored_uint8": 5,
+        "raw_byte_offset": 36323015,
+        "source_block_shape_zyx": [
+          2,
+          4,
+          4
+        ]
+      }
+    ]
+  }
+}

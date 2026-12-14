@@ -1,0 +1,109 @@
+{
+  "source": {
+    "path": "D:\\urchin_ray\\source_materials\\st11_original_tiff\\st-11_fixed-salty-PFA_full-stack_488.tif",
+    "fingerprint": "3191665eb6aac1560aa41a7b78904931f20849bda5b42bb02d2694f36413e783"
+  },
+  "source_shape_zyx": [
+    425,
+    2048,
+    2048
+  ],
+  "source_voxel_zyx_um": [
+    1.0,
+    0.260000057,
+    0.260000057
+  ],
+  "source_bytes": 1782685305,
+  "source_data_offset": 32329,
+  "volumes": [
+    {
+      "key": "whole",
+      "label": "Whole 488 volume",
+      "dim_xyz": [
+        512,
+        512,
+        425
+      ],
+      "origin_zyx": [
+        0,
+        0,
+        0
+      ],
+      "spacing_xyz": [
+        1.040000228,
+        1.040000228,
+        1.0
+      ],
+      "initial_z": 385,
+      "xy_bin": 4
+    },
+    {
+      "key": "native-a",
+      "label": "Region A \u00b7 native",
+      "dim_xyz": [
+        224,
+        224,
+        55
+      ],
+      "origin_zyx": [
+        357,
+        1078,
+        1415
+      ],
+      "spacing_xyz": [
+        0.260000057,
+        0.260000057,
+        1.0
+      ],
+      "initial_z": 385,
+      "xy_bin": 1,
+      "reference_chart_xy": [
+        868,
+        610
+      ],
+      "raw_p50_p95_p99": [
+        6.0,
+        37.0,
+        76.0
+      ],
+      "raw_fraction_at_least_45": 0.036024466604823745
+    },
+    {
+      "key": "native-b",
+      "label": "Region B \u00b7 native",
+      "dim_xyz": [
+        224,
+        224,
+        55
+      ],
+      "origin_zyx": [
+        21,
+        1187,
+        1232
+      ],
+      "spacing_xyz": [
+        0.260000057,
+        0.260000057,
+        1.0
+      ],
+      "initial_z": 41,
+      "xy_bin": 1,
+      "reference_chart_xy": [
+        370,
+        550
+      ],
+      "raw_p50_p95_p99": [
+        5.0,
+        12.0,
+        18.0
+      ],
+      "raw_fraction_at_least_45": 7.174744897959184e-05
+    }
+  ],
+  "display_window": [
+    7,
+    110
+  ],
+  "whole_raw_sha256": "7fe6a78c7127d925150e455f3c6950bc095df5f835189343fde0633d5842d654",
+  "native_crops_pixelwise_verified": true
+}

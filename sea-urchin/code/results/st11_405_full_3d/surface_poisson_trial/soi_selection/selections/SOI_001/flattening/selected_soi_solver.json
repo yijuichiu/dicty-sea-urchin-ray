@@ -1,0 +1,413 @@
+{
+  "method": "libigl 2.6.3 SLIM, CONFORMAL energy, free boundary, no pins",
+  "initialization": "Positive mean-value coordinates with an arc-length circle boundary; circle released in optimization",
+  "spectral_diagnostic": "Unweighted SCP has 19 folded faces, inverse-area SCP has 12; neither is delivered",
+  "iterations": 300,
+  "vertex_count": 5875,
+  "face_count": 11291,
+  "flipped_faces": 0,
+  "collapsed_faces": 0,
+  "boundary_simple": true,
+  "boundary_fixed": false,
+  "pinned_vertex_count": 0,
+  "anisotropy_percentiles_50_90_95_99_max": [
+    1.0228943246375795,
+    1.0767340283965783,
+    1.1375527318999232,
+    1.6424658958340372,
+    16.578540596554497
+  ],
+  "area_weighted_conformal_energy": 1.0057484545558355,
+  "history": [
+    {
+      "iteration": 10,
+      "area_weighted_conformal_energy": 1.0063472408849499,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0294591060665848,
+        1.0923462893349747,
+        1.1576730355140374,
+        1.6647036791702163,
+        52.28146946198297
+      ],
+      "min_signed_uv_double_area": 2.691151829564237e-10,
+      "seconds": 0.94
+    },
+    {
+      "iteration": 20,
+      "area_weighted_conformal_energy": 1.00618921369205,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.028479708648213,
+        1.0855856040311656,
+        1.1501218394138675,
+        1.6457880495039912,
+        45.56314140896582
+      ],
+      "min_signed_uv_double_area": 2.9199015793846287e-10,
+      "seconds": 1.8
+    },
+    {
+      "iteration": 30,
+      "area_weighted_conformal_energy": 1.0060948847525737,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0278889852776043,
+        1.0836471162407029,
+        1.145412075872034,
+        1.644067433396452,
+        42.278585610428095
+      ],
+      "min_signed_uv_double_area": 2.908029395574954e-10,
+      "seconds": 2.44
+    },
+    {
+      "iteration": 40,
+      "area_weighted_conformal_energy": 1.0060262183264288,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0274020408427045,
+        1.0828057712247672,
+        1.143684818804735,
+        1.6434042421638173,
+        40.75862050822242
+      ],
+      "min_signed_uv_double_area": 2.908418329941493e-10,
+      "seconds": 3.03
+    },
+    {
+      "iteration": 50,
+      "area_weighted_conformal_energy": 1.005974978430331,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0269885162186576,
+        1.0813998428991416,
+        1.1417622517912505,
+        1.642219364873406,
+        40.231085653578226
+      ],
+      "min_signed_uv_double_area": 2.9174874948959065e-10,
+      "seconds": 3.58
+    },
+    {
+      "iteration": 60,
+      "area_weighted_conformal_energy": 1.0059361488891998,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0267145643797928,
+        1.0805254661821586,
+        1.1415787717627213,
+        1.6409897456799807,
+        40.030128391618256
+      ],
+      "min_signed_uv_double_area": 2.9325345414984277e-10,
+      "seconds": 4.22
+    },
+    {
+      "iteration": 70,
+      "area_weighted_conformal_energy": 1.005906471700814,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0264217253242771,
+        1.0796807845919882,
+        1.141125809770319,
+        1.6404804475169226,
+        39.929394354782154
+      ],
+      "min_signed_uv_double_area": 2.951718459993555e-10,
+      "seconds": 4.73
+    },
+    {
+      "iteration": 80,
+      "area_weighted_conformal_energy": 1.0058836184189024,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.02611913380935,
+        1.0792542803370946,
+        1.1399244173940866,
+        1.6400451431451797,
+        39.86241124149469
+      ],
+      "min_signed_uv_double_area": 2.9737797559702344e-10,
+      "seconds": 5.27
+    },
+    {
+      "iteration": 90,
+      "area_weighted_conformal_energy": 1.0058658595691163,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.025918375542639,
+        1.0790078745876557,
+        1.1390998962704344,
+        1.639676082427952,
+        39.811373808370256
+      ],
+      "min_signed_uv_double_area": 2.9978320320265206e-10,
+      "seconds": 5.98
+    },
+    {
+      "iteration": 100,
+      "area_weighted_conformal_energy": 1.005833672536719,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0256922940857487,
+        1.0787920315866126,
+        1.1392020185328642,
+        1.6393854241337737,
+        16.853170654881332
+      ],
+      "min_signed_uv_double_area": 3.0215187057356873e-10,
+      "seconds": 6.66
+    },
+    {
+      "iteration": 110,
+      "area_weighted_conformal_energy": 1.0058223101091397,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.025472618515809,
+        1.0787501121504954,
+        1.1385117276371484,
+        1.6391441044670754,
+        17.599663277916306
+      ],
+      "min_signed_uv_double_area": 3.045656228112445e-10,
+      "seconds": 7.25
+    },
+    {
+      "iteration": 120,
+      "area_weighted_conformal_energy": 1.0058132435018725,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.02535921405415,
+        1.0782417926256422,
+        1.1380840137353512,
+        1.6389427060564679,
+        17.80404283629077
+      ],
+      "min_signed_uv_double_area": 3.0702571195077575e-10,
+      "seconds": 7.86
+    },
+    {
+      "iteration": 130,
+      "area_weighted_conformal_energy": 1.0058056964406892,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0251949402689235,
+        1.0777637171105563,
+        1.1381264481130047,
+        1.6387760829553095,
+        17.922437514226793
+      ],
+      "min_signed_uv_double_area": 3.0951016984639885e-10,
+      "seconds": 8.45
+    },
+    {
+      "iteration": 140,
+      "area_weighted_conformal_energy": 1.005799960474471,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0250810440874034,
+        1.0777237264750212,
+        1.138342265383271,
+        1.6386321821456107,
+        15.576652700864104
+      ],
+      "min_signed_uv_double_area": 3.1214831102592013e-10,
+      "seconds": 9.08
+    },
+    {
+      "iteration": 150,
+      "area_weighted_conformal_energy": 1.0057940944858703,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0249513790870275,
+        1.0774204052804084,
+        1.1381882215538277,
+        1.638522531951429,
+        16.126275294892825
+      ],
+      "min_signed_uv_double_area": 3.146329990492756e-10,
+      "seconds": 9.67
+    },
+    {
+      "iteration": 160,
+      "area_weighted_conformal_energy": 1.0057889432371427,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0247531533686403,
+        1.0773418759825049,
+        1.1381977734826032,
+        1.6384343876884113,
+        16.73940727064265
+      ],
+      "min_signed_uv_double_area": 3.1710051455638163e-10,
+      "seconds": 10.34
+    },
+    {
+      "iteration": 170,
+      "area_weighted_conformal_energy": 1.0057843443221341,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.024603676691489,
+        1.077290703007148,
+        1.1381363821120458,
+        1.6383389583808907,
+        17.60295801716482
+      ],
+      "min_signed_uv_double_area": 3.195429589691407e-10,
+      "seconds": 11.05
+    },
+    {
+      "iteration": 180,
+      "area_weighted_conformal_energy": 1.005780381160876,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0244470052381185,
+        1.0772239010752986,
+        1.1381083350954437,
+        1.638086541928128,
+        17.768852069557187
+      ],
+      "min_signed_uv_double_area": 3.2195429997794445e-10,
+      "seconds": 11.64
+    },
+    {
+      "iteration": 190,
+      "area_weighted_conformal_energy": 1.0057767452512811,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0242463772782262,
+        1.0772089400795826,
+        1.1378234042980275,
+        1.6378795197686973,
+        17.954412011809385
+      ],
+      "min_signed_uv_double_area": 3.243299940265435e-10,
+      "seconds": 12.22
+    },
+    {
+      "iteration": 200,
+      "area_weighted_conformal_energy": 1.005773382876908,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0241177480244457,
+        1.0770530468936557,
+        1.1376363387384332,
+        1.6376966911983049,
+        18.10366375810634
+      ],
+      "min_signed_uv_double_area": 3.266666897825955e-10,
+      "seconds": 12.8
+    },
+    {
+      "iteration": 210,
+      "area_weighted_conformal_energy": 1.0057704887412149,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.023992535334802,
+        1.0769894040673003,
+        1.1379353374501167,
+        1.6377302523219026,
+        16.558625630908832
+      ],
+      "min_signed_uv_double_area": 3.290957888663556e-10,
+      "seconds": 13.44
+    },
+    {
+      "iteration": 220,
+      "area_weighted_conformal_energy": 1.0057673464289916,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0238544653647226,
+        1.0768481004638044,
+        1.1380071387285011,
+        1.637570700036098,
+        17.131628920441695
+      ],
+      "min_signed_uv_double_area": 3.313455047476772e-10,
+      "seconds": 14.44
+    },
+    {
+      "iteration": 230,
+      "area_weighted_conformal_energy": 1.005764437904263,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0237265611368351,
+        1.0768982719386133,
+        1.1377552277137122,
+        1.6374159968250572,
+        17.740204903910406
+      ],
+      "min_signed_uv_double_area": 3.335511372379471e-10,
+      "seconds": 15.03
+    },
+    {
+      "iteration": 240,
+      "area_weighted_conformal_energy": 1.005761811176442,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.023597416211885,
+        1.0770104390741813,
+        1.137780315580943,
+        1.6373493510568615,
+        17.723754777269875
+      ],
+      "min_signed_uv_double_area": 3.357121872977676e-10,
+      "seconds": 15.7
+    },
+    {
+      "iteration": 250,
+      "area_weighted_conformal_energy": 1.0057593061775145,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0234749501609781,
+        1.0768932964931068,
+        1.1377879509903952,
+        1.6372964457473929,
+        17.71779877494513
+      ],
+      "min_signed_uv_double_area": 3.3782854042254296e-10,
+      "seconds": 16.25
+    },
+    {
+      "iteration": 260,
+      "area_weighted_conformal_energy": 1.0057569109687874,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0233281478819904,
+        1.0768531111471729,
+        1.1376428621594143,
+        1.6372532325296092,
+        17.719647269952016
+      ],
+      "min_signed_uv_double_area": 3.399003861698504e-10,
+      "seconds": 16.95
+    },
+    {
+      "iteration": 270,
+      "area_weighted_conformal_energy": 1.0057546158407897,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0232224852994602,
+        1.076916135488527,
+        1.1375986227384374,
+        1.6372173957131717,
+        17.727386714822313
+      ],
+      "min_signed_uv_double_area": 3.4192815562246316e-10,
+      "seconds": 17.47
+    },
+    {
+      "iteration": 280,
+      "area_weighted_conformal_energy": 1.0057524127758186,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0231296778039474,
+        1.0770145707334793,
+        1.137612322612183,
+        1.6392641283130913,
+        17.73967081700004
+      ],
+      "min_signed_uv_double_area": 3.4391246828049194e-10,
+      "seconds": 18.16
+    },
+    {
+      "iteration": 290,
+      "area_weighted_conformal_energy": 1.0057502724646863,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0229849070540107,
+        1.0770807511555853,
+        1.1376250860765964,
+        1.6412064142055875,
+        17.93983894143852
+      ],
+      "min_signed_uv_double_area": 3.4585408960631954e-10,
+      "seconds": 18.8
+    },
+    {
+      "iteration": 300,
+      "area_weighted_conformal_energy": 1.0057484545558355,
+      "anisotropy_percentiles_50_90_95_99_max": [
+        1.0228943246375795,
+        1.0767340283965778,
+        1.1375527318999246,
+        1.6424658958340406,
+        16.578540596554497
+      ],
+      "min_signed_uv_double_area": 3.4786445823086373e-10,
+      "seconds": 19.31
+    }
+  ]
+}

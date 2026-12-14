@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brack of dicty point clouds</title><style>
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:#080d14;color:#e7eff8;font-family:system-ui,"Microsoft JhengHei",sans-serif}body{display:flex;flex-direction:column;overflow:hidden}
+header{padding:17px 24px 10px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}h1{font-size:20px;margin:0;font-weight:600}.counts{margin-left:auto;font-size:13px;line-height:1.8;font-variant-numeric:tabular-nums}.green{color:#37ef8b}.red{color:#ff515f}
+.options{display:flex;align-items:center;gap:17px;flex-wrap:wrap;padding:4px 24px 11px;color:#afc2d4;font-size:12px}.options label{display:flex;gap:6px;align-items:center}.options input[type=checkbox]{accent-color:#72bfec}.options select,.options input[type=text]{background:#152232;border:1px solid #30475f;color:#e6eff9;border-radius:5px;padding:5px 7px}.options input[type=text]{width:145px}button{cursor:pointer;background:#1b2d40;color:#eff6ff;border:1px solid #36516b;border-radius:6px;padding:7px 11px}button:hover{background:#2b4762}
+.options input[type=range]{width:112px;accent-color:#83c5ed}.size-value{width:3.8ch;text-align:right;font-variant-numeric:tabular-nums}
+#plot{flex:1;min-height:200px;width:100%}.timeline{display:flex;align-items:center;gap:17px;padding:7px 24px 12px}.timeline button{font-size:17px;width:43px;height:37px}.timeline input{flex:1;accent-color:#83c5ed}.time{font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:143px}footer{padding:0 24px 14px;color:#89a0b7;font-size:12px;min-height:29px}#selected{color:#d6e7f6}
+@media(max-width:750px){header{padding:12px 13px 8px}h1{font-size:17px}.options{padding:3px 13px 8px;gap:11px}.timeline{padding:6px 13px 10px}footer{padding:0 13px 12px}.counts{font-size:12px}.time{min-width:119px;font-size:12px}}
+</style></head><body>
+<header><h1>Brack of dicty point clouds</h1><div class="counts"><div class="green" id="count2"></div><div class="red" id="count3"></div></div></header>
+<div class="options">
+<label class="green"><input type="checkbox" id="ch2" checked>Ch2</label><label class="red"><input type="checkbox" id="ch3" checked>Ch3</label>
+<label><input type="checkbox" id="paths" checked>Trajectories</label><label>Trail<select id="tail"><option value="3">3 frames</option><option value="5" selected>5 frames</option><option value="10">10 frames</option><option value="20">20 frames</option></select></label>
+<label>Min. track points<select id="minLength"><option value="2">2</option><option value="3" selected>3</option><option value="5">5</option><option value="10">10</option><option value="20">20</option></select></label>
+<label>Point size<input type="range" id="pointSize" min="0.05" max="6" step="0.05" value="2.4" aria-label="Point size"><output class="size-value" id="pointSizeValue" for="pointSize">2.40</output></label>
+<label><input type="checkbox" id="predicted">Show gap predictions</label>
+<input type="text" id="trackKey" placeholder="Ch2_T00001" aria-label="Track ID"><button id="find">View track</button>
+</div><div id="plot"></div>
+<div class="timeline"><button id="play" aria-label="Play">▶</button><input id="time" type="range" min="0" max="19" value="0" step="1" aria-label="Time frame"><div class="time" id="timeLabel"></div></div>
+<footer id="trackDetails" hidden><span id="selected"></span></footer>
+<script>__PLOTLY_LIBRARY__</script><script>
+const DATA=__TRACKING_DATA__;
+const $=id=>document.getElementById(id),plot=$('plot'),trackMap=new Map(DATA.tracks.map(t=>[t.key,t]));
+let current=0,selected='',playing=false,timer=null,serial=Promise.resolve();
+const ranges=DATA.axis_limits_um_XYZ,spans=ranges.map(r=>r[1]-r[0]),maxSpan=Math.max(...spans);
+const aspect={x:spans[0]/maxSpan,y:spans[1]/maxSpan,z:spans[2]/maxSpan};
+const axis=(name,i)=>({title:{text:name+' (µm)',font:{size:12,color:'#96abc0'}},range:ranges[i].slice(),autorange:false,showbackground:false,gridcolor:'#243247',zeroline:false,tickfont:{color:'#8a9fb6',size:10},showspikes:false});
+const layout={paper_bgcolor:'#080d14',plot_bgcolor:'#080d14',margin:{l:0,r:0,t:0,b:0},showlegend:false,uirevision:'tracking-fixed',
+scene:{xaxis:axis('X',0),yaxis:axis('Y',1),zaxis:axis('Z',2),aspectmode:'manual',aspectratio:aspect,dragmode:'orbit',uirevision:'tracking-fixed',camera:{up:{x:0,y:0,z:1},eye:{x:1.35,y:1.6,z:1}}}};
+function timeText(s){return `${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;}
+function pointSize(){return Number($('pointSize').value);}
+function markers(c,i){const p=DATA.frames[i].channels[c],visible=$('ch'+c).checked;
+const colors=p.track_ids.map(id=>id<0?'#657387':DATA.channel_colors[c]);
+return {type:'scatter3d',mode:'markers',name:'Ch'+c,x:visible?p.x:[],y:visible?p.y:[],z:visible?p.z:[],
+customdata:visible?p.ids.map((id,j)=>[p.keys[j]||'Unlinked',id,p.volume[j]]):[],marker:{size:pointSize(),color:visible?colors:[],opacity:.93,line:{width:0}},
+hovertemplate:'%{customdata[0]}<br>Mask %{customdata[1]}<br>X %{x:.2f} · Y %{y:.2f} · Z %{z:.2f} µm<br>Volume %{customdata[2]:.1f} µm³<extra>Ch'+c+'</extra>'};}
+function paths(c,i){const x=[],y=[],z=[];if($('paths').checked&&$('ch'+c).checked){const low=Math.max(0,i-Number($('tail').value)+1),minimum=Number($('minLength').value);
+for(const t of DATA.tracks){if(t.channel!==Number(c)||t.observed_count<minimum)continue;for(let j=0;j<t.t.length;j++){if(t.t[j]<low||t.t[j]>i)continue;if(t.dummy[j]){x.push(null);y.push(null);z.push(null);}else{x.push(t.x[j]);y.push(t.y[j]);z.push(t.z[j]);}}x.push(null);y.push(null);z.push(null);}}
+return {type:'scatter3d',mode:'lines',name:'Ch'+c+' paths',x,y,z,line:{color:DATA.channel_colors[c],width:2},opacity:.4,hoverinfo:'skip'};}
+function selectedTrace(){const x=[],y=[],z=[],customdata=[];const t=trackMap.get(selected);if(t&&$('ch'+t.channel).checked){for(let j=0;j<t.t.length;j++){if(t.dummy[j]){x.push(null);y.push(null);z.push(null);customdata.push(['Gap prediction']);}else{x.push(t.x[j]);y.push(t.y[j]);z.push(t.z[j]);customdata.push([t.t[j],t.local_ids[j]]);}}}
+return {type:'scatter3d',mode:'lines+markers',name:'Selected track',x,y,z,customdata,line:{color:'#ffdf7d',width:6},marker:{color:'#ffe39b',size:pointSize()*1.6},hovertemplate:selected+'<br>Frame %{customdata[0]} · Mask %{customdata[1]}<extra></extra>'};}
+function predicted(i){const x=[],y=[],z=[],keys=[];if($('predicted').checked){for(const t of DATA.tracks){if(!$('ch'+t.channel).checked)continue;for(let j=0;j<t.t.length;j++){if(t.t[j]===i&&t.dummy[j]){x.push(t.x[j]);y.push(t.y[j]);z.push(t.z[j]);keys.push(t.key);}}}}
+return {type:'scatter3d',mode:'markers',name:'Gap predictions',x,y,z,customdata:keys,marker:{color:'#f0c377',size:pointSize()*1.7,symbol:'diamond'},hovertemplate:'%{customdata}<br>Gap prediction (not observed)<extra></extra>'};}
+function describe(){const t=trackMap.get(selected);$('trackDetails').hidden=!selected;if(!selected){$('selected').textContent='';return;}
+$('selected').textContent=t?`${t.key} · Frames ${t.t[0]}–${t.t[t.t.length-1]} · ${t.observed_count} observed points · ${t.dummy.filter(Boolean).length} gap predictions`:'Track ID not found.';}
+function draw(i){if(!Number.isInteger(i)||i<0||i>19)throw Error('Frame out of range');current=i;$('time').value=i;const f=DATA.frames[i];$('timeLabel').textContent=`Frame ${i} · ${timeText(f.time_s)}`;$('pointSizeValue').textContent=pointSize().toFixed(2);
+for(const c of ['2','3']){const p=f.channels[c];$('count'+c).textContent=`Ch${c} ${p.count.toLocaleString('en-US')}`;}
+describe();const traces=[markers('2',i),markers('3',i),paths('2',i),paths('3',i),selectedTrace(),predicted(i)];
+serial=serial.then(()=>{if(!plot.data)return Plotly.newPlot(plot,traces,layout,{displayModeBar:false,responsive:true,scrollZoom:true});
+return Plotly.restyle(plot,{x:traces.map(t=>t.x),y:traces.map(t=>t.y),z:traces.map(t=>t.z),customdata:traces.map(t=>t.customdata||[]),
+'marker.color':traces.map(t=>t.marker?t.marker.color:undefined),'marker.size':traces.map(t=>t.marker?t.marker.size:undefined),hovertemplate:traces.map(t=>t.hovertemplate||undefined)},[0,1,2,3,4,5]);});return serial;}
+function stop(){playing=false;clearTimeout(timer);$('play').textContent='▶';$('play').setAttribute('aria-label','Play');}
+async function tick(){if(!playing)return;if(current===19){stop();return;}await draw(current+1);if(playing)timer=setTimeout(tick,500);}
+$('play').onclick=async()=>{if(playing){stop();return;}if(current===19)await draw(0);playing=true;$('play').textContent='Ⅱ';$('play').setAttribute('aria-label','Pause');timer=setTimeout(tick,500);};
+$('time').oninput=()=>{stop();draw(Number($('time').value));};for(const id of ['ch2','ch3','paths','tail','minLength','predicted'])$(id).onchange=()=>draw(current);$('pointSize').oninput=()=>draw(current);
+function choose(key){selected=key.trim();$('trackKey').value=selected;return draw(current);}$('find').onclick=()=>choose($('trackKey').value);$('trackKey').onkeydown=e=>{if(e.key==='Enter')choose($('trackKey').value);};
+window.trackingData=DATA;window.setTrackingFrame=draw;window.selectTrack=choose;
+window.trackingState=()=>({index:current,displayFrame:current,originalFrame:DATA.frames[current].original_frame,playing,selectedKey:selected,pointSize:pointSize(),markerCounts:plot.data.slice(0,2).map(t=>t.x.length),selectedPoints:plot.data[4].x.filter(v=>v!==null).length,predictedPoints:plot.data[5].x.length});
+draw(0).then(()=>{plot.on('plotly_click',e=>{const p=e.points[0];if((p.curveNumber===0||p.curveNumber===1)&&p.customdata[0]!=='Unlinked')choose(p.customdata[0]);});window.trackingReady=true;});
+</script></body></html>

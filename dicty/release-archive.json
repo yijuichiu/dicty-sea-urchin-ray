@@ -1,0 +1,17 @@
+{
+  "archive": "26110_11_30_pointcloud_traj_tiff_data_code.zip",
+  "bytes": 4035833606,
+  "sha256": "3f34fbc8a53c94e8d7c79379642188ddc58df396d73550bac109db97a44cc0de",
+  "parts": [
+    {
+      "name": "26110_11_30_pointcloud_traj_tiff_data_code.zip.001",
+      "bytes": 2000000000,
+      "sha256": "16cd518c6bd16a63ebd2f0982280e4c68512e4de5c61029dc7e05ccf409e360e"
+    },
+    {
+      "name": "26110_11_30_pointcloud_traj_tiff_data_code.zip.002",
+      "bytes": 2035833606,
+      "sha256": "bc888f5dc5a609765a5c5809c2247c714eb473f3c57b1e2f615713cc40f5495a"
+    }
+  ]
+}

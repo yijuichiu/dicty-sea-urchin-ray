@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>original point cloud</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:#080c11;color:#edf4fa;font-family:system-ui,"Microsoft JhengHei",sans-serif}
+body{display:flex;flex-direction:column;overflow:hidden}header{padding:20px 26px 8px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+h1{font-size:20px;font-weight:600;margin:0}
+.channels{margin-left:auto;display:flex;flex-direction:column;gap:5px;font-size:14px;font-variant-numeric:tabular-nums}.green{color:#37ef8b}.red{color:#ff515f}
+#plot{flex:1;min-height:220px;width:100%}.controls{display:flex;align-items:center;gap:18px;padding:8px 26px 18px}
+button{background:#1d2936;color:#f1f6fa;border:1px solid #354a5d;border-radius:7px;width:44px;height:40px;display:grid;place-items:center;cursor:pointer}
+button:hover{background:#2b3d4f}button svg{width:18px;height:18px;fill:currentColor}.pause-icon{display:none}.is-playing .play-icon{display:none}.is-playing .pause-icon{display:block}
+input{flex:1;accent-color:#a0c8e6;cursor:pointer}
+@media(max-width:680px){header{padding:14px 14px 4px;gap:10px}h1{font-size:17px}.controls{padding:6px 14px 12px}}
+</style></head><body>
+<header><h1>original point cloud</h1><div class="channels"><span class="green" id="greenCount"></span><span class="red" id="redCount"></span></div></header>
+<div id="plot"></div>
+<div class="controls"><button id="play" type="button" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="play-icon" d="M7 3L21 12L7 21Z"/><g class="pause-icon"><path d="M5 3H10V21H5Z"/><path d="M14 3H19V21H14Z"/></g></svg></button><input id="time" type="range" min="0" max="19" value="0" step="1" aria-label="Time frame"></div>
+<script>__PLOTLY_LIBRARY__</script><script>
+const DATA=__POINTCLOUD_DATA__;
+const plot=document.getElementById('plot'),slider=document.getElementById('time'),play=document.getElementById('play');
+let current=0,playing=false,timer=null,renderSerial=Promise.resolve();
+function trace(channel){const p=DATA.frames[0].channels[channel];return {type:'scatter3d',mode:'markers',name:'Ch'+channel,x:p.x,y:p.y,z:p.z,customdata:p.ids,
+ marker:{size:2.2,color:DATA.channel_colors[channel],opacity:.92,line:{width:0}},hoverinfo:'skip'};}
+const AXIS_RANGES=DATA.axis_limits_um_XYZ.map(r=>Object.freeze(r.slice()));
+const SPANS=AXIS_RANGES.map(r=>r[1]-r[0]),ASPECT_SCALE=Math.cbrt(SPANS.reduce((a,b)=>a*b,1));
+const FIXED_ASPECT={x:SPANS[0]/ASPECT_SCALE,y:SPANS[1]/ASPECT_SCALE,z:SPANS[2]/ASPECT_SCALE};
+const axis=(name,i)=>({title:{text:name+' (µm)',font:{size:13,color:'#9eb2c4'}},range:AXIS_RANGES[i].slice(),autorange:false,
+ tickmode:'array',tickvals:Array.from({length:Math.floor(AXIS_RANGES[i][1]/50)-Math.ceil(AXIS_RANGES[i][0]/50)+1},(_,j)=>(Math.ceil(AXIS_RANGES[i][0]/50)+j)*50),
+ showbackground:false,gridcolor:'#23303d',zeroline:false,linecolor:'#506172',tickfont:{size:11,color:'#7f96ab'},showspikes:false});
+const layout={paper_bgcolor:'#080c11',plot_bgcolor:'#080c11',margin:{l:0,r:0,t:0,b:0},showlegend:false,uirevision:'fixed-physical-view',
+ scene:{xaxis:axis('X',0),yaxis:axis('Y',1),zaxis:axis('Z',2),aspectmode:'manual',aspectratio:FIXED_ASPECT,dragmode:'orbit',uirevision:'fixed-physical-view',camera:{up:{x:0,y:0,z:1},eye:{x:1.35,y:1.6,z:1.0}}}};
+function labels(i){const f=DATA.frames[i];document.getElementById('greenCount').textContent=`● Ch2　${f.channels['2'].count}`;document.getElementById('redCount').textContent=`● Ch3　${f.channels['3'].count}`;slider.value=i;}
+function draw(i){if(!Number.isInteger(i)||i<0||i>=20)throw Error('Frame outside11–30');current=i;labels(i);const f=DATA.frames[i],a=f.channels['2'],b=f.channels['3'];
+ renderSerial=renderSerial.then(()=>Plotly.restyle(plot,{x:[a.x,b.x],y:[a.y,b.y],z:[a.z,b.z],customdata:[a.ids,b.ids]},[0,1]));return renderSerial;}
+function stop(){playing=false;clearTimeout(timer);play.classList.remove('is-playing');play.setAttribute('aria-label','Play');}
+async function tick(){if(!playing)return;if(current===19){stop();return;}await draw(current+1);if(playing)timer=setTimeout(tick,500);}
+play.addEventListener('click',async()=>{if(playing){stop();return;}if(current===19)await draw(0);playing=true;play.classList.add('is-playing');play.setAttribute('aria-label','Pause');timer=setTimeout(tick,500);});
+slider.addEventListener('input',()=>{stop();draw(Number(slider.value));});
+window.pointCloudData=DATA;window.setCloudFrame=draw;window.pointCloudState=()=>({index:current,originalFrame:DATA.frames[current].original_frame,playing,renderedCounts:plot.data.map(t=>t.x.length)});
+Plotly.newPlot(plot,[trace('2'),trace('3')],layout,{displayModeBar:false,responsive:true,scrollZoom:true}).then(()=>{labels(0);window.pointCloudReady=true;});
+</script></body></html>

@@ -1,0 +1,79 @@
+{
+  "native_488_source": {
+    "path": "D:\\urchin_ray\\source_materials\\st11_original_tiff\\st-11_fixed-salty-PFA_full-stack_488.tif",
+    "fingerprint": "3191665eb6aac1560aa41a7b78904931f20849bda5b42bb02d2694f36413e783"
+  },
+  "local_depth_search_um": [
+    -12.0,
+    -11.0,
+    -10.0,
+    -9.0,
+    -8.0,
+    -7.0,
+    -6.0,
+    -5.0,
+    -4.0,
+    -3.0,
+    -2.0,
+    -1.0,
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0
+  ],
+  "thin_projection_half_width_um": 1.0,
+  "step_um": 0.5,
+  "local_depth_percentiles_0_10_50_90_100_um": [
+    [
+      -12.000000000000002,
+      -12.000000000000002
+    ],
+    [
+      -7.538697655538258,
+      -9.27131924854612
+    ],
+    [
+      -1.2201489302802253,
+      -1.9598465507393226
+    ],
+    [
+      1.8252475682521545,
+      2.5161299409505213
+    ],
+    [
+      11.853249537535394,
+      11.91599833382121
+    ]
+  ],
+  "native_tiff_sample_verification": {
+    "sample_positions": 128,
+    "exact_rounded_intensity_matches": 128,
+    "local_depth_ranges_and_atlas_values_checked": true
+  },
+  "illustrative_right_region_native_probe": {
+    "chart_pixel_origin_and_scale": "1000-pixel comparison, zero-based",
+    "interior_locations_checked": 181,
+    "locations_with_488_gain_gt_20_and_maximum_outside_old_window": 75,
+    "example_chart_xy": [
+      868,
+      610
+    ],
+    "example_mesh_xyz_um": [
+      395.962264897549,
+      309.6618903658908,
+      378.602300341165
+    ],
+    "example_local_peak_depth_um": 5.234319172497496,
+    "example_original_wide_mip": 24.584925552554058,
+    "example_local_mip": 115.93128366113876
+  }
+}

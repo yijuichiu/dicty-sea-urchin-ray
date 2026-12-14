@@ -1,0 +1,47 @@
+{
+  "source": "D:\\urchin_ray\\source_materials\\st12_st14_original_tiff\\st-14_fixed-salty-PFA_full-stack_488.tif",
+  "source_sampled_sha256": "3adce4c07fcfc4220ace79187e7489734dfd47e556d379abf899361ba87eb6eb",
+  "source_shape_zyx": [
+    355,
+    2049,
+    2048
+  ],
+  "voxel_zyx_um": [
+    1.0,
+    0.260000057,
+    0.260000057
+  ],
+  "projection_offset_um": [
+    -6.0,
+    -5.5,
+    -5.0,
+    -4.5,
+    -4.0,
+    -3.5,
+    -3.0,
+    -2.5,
+    -2.0,
+    -1.5,
+    -1.0,
+    -0.5,
+    0.0,
+    0.5,
+    1.0
+  ],
+  "fluorescence": "Trilinear samples of the original TIFF; maximum along each surface normal.",
+  "geometry": "13-view visual hull of connected 488 foreground; marching cubes with light mesh smoothing.",
+  "geometry_threshold": 13,
+  "morphology_grid_zyx_um": [
+    2.0798816568047336,
+    2.076445767720703,
+    2.080000456
+  ],
+  "total_faces": 35000,
+  "visible_faces": 34473,
+  "omitted_caps": 527,
+  "texture_samples_with_no_valid_source": 0,
+  "display_levels": [
+    11,
+    47.0
+  ]
+}

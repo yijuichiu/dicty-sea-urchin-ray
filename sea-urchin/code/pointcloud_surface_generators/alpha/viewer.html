@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alpha Shape</title>
+<style>
+:root {color-scheme:dark; font:15px system-ui,sans-serif; background:#0c141d; color:#e0eaf5}
+body {margin:0; display:flex; flex-direction:column; height:100dvh}
+header {padding:14px 20px 8px}
+.controls {display:flex; gap:10px; flex-wrap:wrap; align-items:center}
+label {white-space:nowrap}
+select {font:inherit; color:inherit; padding:6px 9px; background:#203040; border:1px solid #435b70; border-radius:4px}
+main {flex:1; width:100%; min-height:0}
+main > div {height:100%}
+</style>
+</head>
+<body>
+<header>
+<div class="controls">
+<label>Alpha Radius <select id="radius" aria-label="Alpha radius">__RADII__</select></label>
+<select id="view" aria-label="View">
+<option value="angled">Oblique</option><option value="side">Side</option><option value="bottom">Bottom (−Z)</option>
+<option value="top">Top (+Z)</option><option value="custom">Custom</option>
+</select>
+<label><input id="show-faces" type="checkbox" checked>Faces</label>
+<label><input id="show-points" type="checkbox" __POINTS_CHECKED__>Points</label>
+<select id="opacity" aria-label="Surface opacity">
+<option value="1">Opaque</option><option value="0.48">Translucent</option><option value="0.20">Faint</option>
+</select>
+</div>
+</header>
+<main>__PLOT__</main>
+</body>
+</html>
